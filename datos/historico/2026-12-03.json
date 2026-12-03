@@ -1,0 +1,4753 @@
+{
+  "version": 3,
+  "generado": "2026-12-03T11:32:57",
+  "indice": "NQ",
+  "fecha_sesion": "2026-12-03",
+  "fecha_datos": "2026-12-02",
+  "preliminar": false,
+  "boletin": {
+    "tipo": "FINAL",
+    "comprobaciones": null
+  },
+  "fuente": "Databento GLBX.MDP3 (open interest y liquidaciones de CME, sin PDF)",
+  "precio_ref": 27415.0,
+  "origen_precio": "liquidación del futuro (cierre anterior)",
+  "futuro_liquidacion": 27415.0,
+  "contrato_ref": "DEC26",
+  "vencimiento_limite": "2026-12-18",
+  "vencimientos_incluidos": [
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-18"
+  ],
+  "regimen": "positiva",
+  "gex_total": 133541810.4319,
+  "gamma_flip": 27356.1978,
+  "iv_atm": 0.213,
+  "vencimiento_iv": "2026-12-03",
+  "movimiento": {
+    "desviacion": 367.8739,
+    "rango_68": [
+      27047.1261,
+      27782.8739
+    ],
+    "rango_95": [
+      26679.2521,
+      28150.7479
+    ]
+  },
+  "straddle": 294.0,
+  "strike_straddle": 27410.0,
+  "jerarquia": {
+    "umbrales_gex_bruta": {
+      "p_secundario": 50682642.4073,
+      "p_principal": 153760517.9997
+    },
+    "niveles_antes_de_fusionar": 10,
+    "ancho_zona": 18.3937,
+    "distancia_fusion": 36.7874
+  },
+  "zonas_0dte": [
+    {
+      "desde": 27310.0,
+      "hasta": 27310.0,
+      "gex_0dte": -17649440.8412,
+      "strikes": [
+        27310.0
+      ],
+      "zona_desde": 27305.0,
+      "zona_hasta": 27315.0,
+      "texto": "27.310"
+    }
+  ],
+  "niveles": [
+    {
+      "desde": 28000.0,
+      "hasta": 28000.0,
+      "texto": "28.000",
+      "tipos": [
+        "Muro de calls"
+      ],
+      "notas": [],
+      "oi_calls": 2872.0,
+      "oi_puts": 2728.0,
+      "gex_neto": 13414188.9855,
+      "gex_abs": 13414188.9855,
+      "gex_calls": 135856196.9052,
+      "gex_puts": -122442007.9197,
+      "gex_0dte": 25492.8776,
+      "por_vencimiento": [
+        {
+          "vencimiento": "2026-12-03",
+          "productos": [
+            "JUEVES"
+          ],
+          "gex": 25492.8776,
+          "oi_calls": 47.0,
+          "oi_puts": 3.0
+        },
+        {
+          "vencimiento": "2026-12-04",
+          "productos": [
+            "W1"
+          ],
+          "gex": 30882699.028,
+          "oi_calls": 681.0,
+          "oi_puts": 49.0
+        },
+        {
+          "vencimiento": "2026-12-07",
+          "productos": [
+            "LUNES"
+          ],
+          "gex": 4161221.3956,
+          "oi_calls": 70.0,
+          "oi_puts": 3.0
+        },
+        {
+          "vencimiento": "2026-12-08",
+          "productos": [
+            "MARTES"
+          ],
+          "gex": 3676421.1662,
+          "oi_calls": 58.0,
+          "oi_puts": 0.0
+        },
+        {
+          "vencimiento": "2026-12-09",
+          "productos": [
+            "MIERCOLES"
+          ],
+          "gex": 5243037.3844,
+          "oi_calls": 86.0,
+          "oi_puts": 0.0
+        },
+        {
+          "vencimiento": "2026-12-10",
+          "productos": [
+            "JUEVES"
+          ],
+          "gex": 342169.7618,
+          "oi_calls": 6.0,
+          "oi_puts": 0.0
+        },
+        {
+          "vencimiento": "2026-12-11",
+          "productos": [
+            "W2"
+          ],
+          "gex": 13684448.1138,
+          "oi_calls": 269.0,
+          "oi_puts": 17.0
+        },
+        {
+          "vencimiento": "2026-12-14",
+          "productos": [
+            "LUNES"
+          ],
+          "gex": 1286678.9205,
+          "oi_calls": 25.0,
+          "oi_puts": 0.0
+        },
+        {
+          "vencimiento": "2026-12-15",
+          "productos": [
+            "MARTES"
+          ],
+          "gex": 638723.0635,
+          "oi_calls": 13.0,
+          "oi_puts": 0.0
+        },
+        {
+          "vencimiento": "2026-12-18",
+          "productos": [
+            "TRIMESTRAL"
+          ],
+          "gex": -46526702.726,
+          "oi_calls": 1617.0,
+          "oi_puts": 2656.0
+        }
+      ],
+      "gex_bruta_estructural": 258269235.6458,
+      "categoria": "principal",
+      "zona_desde": 27981.6063,
+      "zona_hasta": 28018.3937,
+      "fusionados": [],
+      "venc_principal": "2026-12-18",
+      "prob_toque": 0.1156,
+      "cex": -51.3499,
+      "vex": 2.9003,
+      "efecto_charm": "debilita",
+      "confluencia": null,
+      "estado": null,
+      "hora_toque": null,
+      "nota": "",
+      "seguimiento": {
+        "toques": null,
+        "hora_primer_toque": null,
+        "roto": null,
+        "aceptado": null,
+        "excursiones": {
+          "15": {
+            "favor": null,
+            "contra": null
+          },
+          "30": {
+            "favor": null,
+            "contra": null
+          },
+          "60": {
+            "favor": null,
+            "contra": null
+          }
+        }
+      },
+      "muro_corto": [],
+      "fiabilidad": {
+        "tipo": "Muro de calls",
+        "local": "positiva",
+        "papel": "techo",
+        "texto": "sin estudio"
+      },
+      "estado_muro": "fiable",
+      "categoria_visual": "principal",
+      "etiquetas_fiabilidad": [],
+      "codigo_fiabilidad": "-"
+    },
+    {
+      "desde": 27750.0,
+      "hasta": 27750.0,
+      "texto": "27.750",
+      "tipos": [
+        "Resistencia"
+      ],
+      "notas": [],
+      "oi_calls": 870.0,
+      "oi_puts": 184.0,
+      "gex_neto": 40954490.0352,
+      "gex_abs": 40954490.0352,
+      "gex_calls": 51504052.5778,
+      "gex_puts": -10549562.5426,
+      "gex_0dte": 3087072.3877,
+      "por_vencimiento": [
+        {
+          "vencimiento": "2026-12-03",
+          "productos": [
+            "JUEVES"
+          ],
+          "gex": 3087072.3877,
+          "oi_calls": 57.0,
+          "oi_puts": 1.0
+        },
+        {
+          "vencimiento": "2026-12-04",
+          "productos": [
+            "W1"
+          ],
+          "gex": 9971192.6321,
+          "oi_calls": 122.0,
+          "oi_puts": 29.0
+        },
+        {
+          "vencimiento": "2026-12-07",
+          "productos": [
+            "LUNES"
+          ],
+          "gex": 1777823.1528,
+          "oi_calls": 21.0,
+          "oi_puts": 2.0
+        },
+        {
+          "vencimiento": "2026-12-08",
+          "productos": [
+            "MARTES"
+          ],
+          "gex": 999184.7676,
+          "oi_calls": 12.0,
+          "oi_puts": 0.0
+        },
+        {
+          "vencimiento": "2026-12-09",
+          "productos": [
+            "MIERCOLES"
+          ],
+          "gex": 291624.9441,
+          "oi_calls": 4.0,
+          "oi_puts": 0.0
+        },
+        {
+          "vencimiento": "2026-12-10",
+          "productos": [
+            "JUEVES"
+          ],
+          "gex": 645544.8352,
+          "oi_calls": 10.0,
+          "oi_puts": 0.0
+        },
+        {
+          "vencimiento": "2026-12-11",
+          "productos": [
+            "W2"
+          ],
+          "gex": 4078010.2431,
+          "oi_calls": 72.0,
+          "oi_puts": 4.0
+        },
+        {
+          "vencimiento": "2026-12-14",
+          "productos": [
+            "LUNES"
+          ],
+          "gex": 334892.0587,
+          "oi_calls": 6.0,
+          "oi_puts": 0.0
+        },
+        {
+          "vencimiento": "2026-12-15",
+          "productos": [
+            "MARTES"
+          ],
+          "gex": 1104465.2636,
+          "oi_calls": 21.0,
+          "oi_puts": 0.0
+        },
+        {
+          "vencimiento": "2026-12-18",
+          "productos": [
+            "TRIMESTRAL"
+          ],
+          "gex": 18664679.7503,
+          "oi_calls": 545.0,
+          "oi_puts": 148.0
+        }
+      ],
+      "gex_bruta_estructural": 58856290.1473,
+      "categoria": "secundario",
+      "zona_desde": 27731.6063,
+      "zona_hasta": 27768.3937,
+      "fusionados": [],
+      "venc_principal": "2026-12-18",
+      "prob_toque": 0.3654,
+      "cex": -25.7919,
+      "vex": 4.5334,
+      "efecto_charm": null,
+      "confluencia": null,
+      "estado": null,
+      "hora_toque": null,
+      "nota": "",
+      "seguimiento": {
+        "toques": null,
+        "hora_primer_toque": null,
+        "roto": null,
+        "aceptado": null,
+        "excursiones": {
+          "15": {
+            "favor": null,
+            "contra": null
+          },
+          "30": {
+            "favor": null,
+            "contra": null
+          },
+          "60": {
+            "favor": null,
+            "contra": null
+          }
+        }
+      },
+      "muro_corto": [],
+      "fiabilidad": {
+        "tipo": "Resistencia",
+        "local": "positiva",
+        "papel": "techo",
+        "texto": "sin estudio"
+      },
+      "categoria_visual": "menor",
+      "contexto": "contexto: sin ventaja histórica",
+      "etiquetas_fiabilidad": [],
+      "codigo_fiabilidad": "c"
+    },
+    {
+      "desde": 27700.0,
+      "hasta": 27700.0,
+      "texto": "27.700",
+      "tipos": [
+        "OI relevante"
+      ],
+      "notas": [],
+      "oi_calls": 706.0,
+      "oi_puts": 276.0,
+      "gex_neto": 34852330.22,
+      "gex_abs": 34852330.22,
+      "gex_calls": 50508298.9949,
+      "gex_puts": -15655968.775,
+      "gex_0dte": 14990695.733,
+      "por_vencimiento": [
+        {
+          "vencimiento": "2026-12-03",
+          "productos": [
+            "JUEVES"
+          ],
+          "gex": 14990695.733,
+          "oi_calls": 169.0,
+          "oi_puts": 9.0
+        },
+        {
+          "vencimiento": "2026-12-04",
+          "productos": [
+            "W1"
+          ],
+          "gex": 8115405.7443,
+          "oi_calls": 95.0,
+          "oi_puts": 26.0
+        },
+        {
+          "vencimiento": "2026-12-07",
+          "productos": [
+            "LUNES"
+          ],
+          "gex": 1569887.4742,
+          "oi_calls": 22.0,
+          "oi_puts": 6.0
+        },
+        {
+          "vencimiento": "2026-12-08",
+          "productos": [
+            "MARTES"
+          ],
+          "gex": 1030082.1869,
+          "oi_calls": 12.0,
+          "oi_puts": 0.0
+        },
+        {
+          "vencimiento": "2026-12-09",
+          "productos": [
+            "MIERCOLES"
+          ],
+          "gex": 668559.324,
+          "oi_calls": 9.0,
+          "oi_puts": 0.0
+        },
+        {
+          "vencimiento": "2026-12-10",
+          "productos": [
+            "JUEVES"
+          ],
+          "gex": 718788.3878,
+          "oi_calls": 11.0,
+          "oi_puts": 0.0
+        },
+        {
+          "vencimiento": "2026-12-11",
+          "productos": [
+            "W2"
+          ],
+          "gex": 2119750.8848,
+          "oi_calls": 41.0,
+          "oi_puts": 6.0
+        },
+        {
+          "vencimiento": "2026-12-14",
+          "productos": [
+            "LUNES"
+          ],
+          "gex": 450105.2689,
+          "oi_calls": 8.0,
+          "oi_puts": 0.0
+        },
+        {
+          "vencimiento": "2026-12-15",
+          "productos": [
+            "MARTES"
+          ],
+          "gex": 0.0,
+          "oi_calls": 0.0,
+          "oi_puts": 0.0
+        },
+        {
+          "vencimiento": "2026-12-18",
+          "productos": [
+            "TRIMESTRAL"
+          ],
+          "gex": 5189055.216,
+          "oi_calls": 339.0,
+          "oi_puts": 229.0
+        }
+      ],
+      "gex_bruta_estructural": 49487118.7669,
+      "categoria": "menor",
+      "zona_desde": 27681.6063,
+      "zona_hasta": 27718.3937,
+      "fusionados": [],
+      "venc_principal": "2026-12-18",
+      "prob_toque": 0.4409,
+      "cex": -60.4742,
+      "vex": 3.3044,
+      "efecto_charm": null,
+      "confluencia": null,
+      "estado": null,
+      "hora_toque": null,
+      "nota": "",
+      "seguimiento": {
+        "toques": null,
+        "hora_primer_toque": null,
+        "roto": null,
+        "aceptado": null,
+        "excursiones": {
+          "15": {
+            "favor": null,
+            "contra": null
+          },
+          "30": {
+            "favor": null,
+            "contra": null
+          },
+          "60": {
+            "favor": null,
+            "contra": null
+          }
+        }
+      },
+      "muro_corto": [],
+      "fiabilidad": {
+        "tipo": "OI relevante",
+        "local": "positiva",
+        "papel": "techo",
+        "texto": "sin estudio"
+      },
+      "categoria_visual": "menor",
+      "contexto": "contexto: sin ventaja histórica",
+      "etiquetas_fiabilidad": [],
+      "codigo_fiabilidad": "c"
+    },
+    {
+      "desde": 27600.0,
+      "hasta": 27600.0,
+      "texto": "27.600",
+      "tipos": [
+        "Resistencia"
+      ],
+      "notas": [],
+      "oi_calls": 768.0,
+      "oi_puts": 143.0,
+      "gex_neto": 62341973.1462,
+      "gex_abs": 62341973.1462,
+      "gex_calls": 76951558.7166,
+      "gex_puts": -14609585.5704,
+      "gex_0dte": 29677596.3451,
+      "por_vencimiento": [
+        {
+          "vencimiento": "2026-12-03",
+          "productos": [
+            "JUEVES"
+          ],
+          "gex": 29677596.3451,
+          "oi_calls": 181.0,
+          "oi_puts": 31.0
+        },
+        {
+          "vencimiento": "2026-12-04",
+          "productos": [
+            "W1"
+          ],
+          "gex": 7643422.8129,
+          "oi_calls": 89.0,
+          "oi_puts": 32.0
+        },
+        {
+          "vencimiento": "2026-12-07",
+          "productos": [
+            "LUNES"
+          ],
+          "gex": 1461475.5292,
+          "oi_calls": 17.0,
+          "oi_puts": 3.0
+        },
+        {
+          "vencimiento": "2026-12-08",
+          "productos": [
+            "MARTES"
+          ],
+          "gex": 1248275.7003,
+          "oi_calls": 14.0,
+          "oi_puts": 0.0
+        },
+        {
+          "vencimiento": "2026-12-09",
+          "productos": [
+            "MIERCOLES"
+          ],
+          "gex": 303648.868,
+          "oi_calls": 4.0,
+          "oi_puts": 0.0
+        },
+        {
+          "vencimiento": "2026-12-10",
+          "productos": [
+            "JUEVES"
+          ],
+          "gex": 596023.7646,
+          "oi_calls": 9.0,
+          "oi_puts": 0.0
+        },
+        {
+          "vencimiento": "2026-12-11",
+          "productos": [
+            "W2"
+          ],
+          "gex": 14489656.0231,
+          "oi_calls": 254.0,
+          "oi_puts": 17.0
+        },
+        {
+          "vencimiento": "2026-12-14",
+          "productos": [
+            "LUNES"
+          ],
+          "gex": 1870305.0745,
+          "oi_calls": 33.0,
+          "oi_puts": 0.0
+        },
+        {
+          "vencimiento": "2026-12-15",
+          "productos": [
+            "MARTES"
+          ],
+          "gex": 0.0,
+          "oi_calls": 0.0,
+          "oi_puts": 0.0
+        },
+        {
+          "vencimiento": "2026-12-18",
+          "productos": [
+            "TRIMESTRAL"
+          ],
+          "gex": 5051569.0285,
+          "oi_calls": 167.0,
+          "oi_puts": 60.0
+        }
+      ],
+      "gex_bruta_estructural": 49616808.1193,
+      "categoria": "menor",
+      "zona_desde": 27581.6063,
+      "zona_hasta": 27618.3937,
+      "fusionados": [],
+      "venc_principal": "2026-12-11",
+      "prob_toque": 0.6162,
+      "cex": -73.9319,
+      "vex": 3.8012,
+      "efecto_charm": null,
+      "confluencia": null,
+      "estado": null,
+      "hora_toque": null,
+      "nota": "",
+      "seguimiento": {
+        "toques": null,
+        "hora_primer_toque": null,
+        "roto": null,
+        "aceptado": null,
+        "excursiones": {
+          "15": {
+            "favor": null,
+            "contra": null
+          },
+          "30": {
+            "favor": null,
+            "contra": null
+          },
+          "60": {
+            "favor": null,
+            "contra": null
+          }
+        }
+      },
+      "muro_corto": [],
+      "fiabilidad": {
+        "tipo": "Resistencia",
+        "local": "positiva",
+        "papel": "techo",
+        "texto": "sin estudio"
+      },
+      "categoria_visual": "menor",
+      "contexto": "contexto: sin ventaja histórica",
+      "etiquetas_fiabilidad": [],
+      "codigo_fiabilidad": "c"
+    },
+    {
+      "desde": 27500.0,
+      "hasta": 27500.0,
+      "texto": "27.500",
+      "tipos": [
+        "Resistencia",
+        "Imán"
+      ],
+      "notas": [],
+      "oi_calls": 1402.0,
+      "oi_puts": 1084.0,
+      "gex_neto": 44609339.1103,
+      "gex_abs": 44609339.1103,
+      "gex_calls": 121420867.1129,
+      "gex_puts": -76811528.0025,
+      "gex_0dte": 10186516.1669,
+      "por_vencimiento": [
+        {
+          "vencimiento": "2026-12-03",
+          "productos": [
+            "JUEVES"
+          ],
+          "gex": 10186516.1669,
+          "oi_calls": 117.0,
+          "oi_puts": 82.0
+        },
+        {
+          "vencimiento": "2026-12-04",
+          "productos": [
+            "W1"
+          ],
+          "gex": 22062848.2989,
+          "oi_calls": 205.0,
+          "oi_puts": 50.0
+        },
+        {
+          "vencimiento": "2026-12-07",
+          "productos": [
+            "LUNES"
+          ],
+          "gex": 2245470.9252,
+          "oi_calls": 26.0,
+          "oi_puts": 5.0
+        },
+        {
+          "vencimiento": "2026-12-08",
+          "productos": [
+            "MARTES"
+          ],
+          "gex": 1623168.6442,
+          "oi_calls": 22.0,
+          "oi_puts": 4.0
+        },
+        {
+          "vencimiento": "2026-12-09",
+          "productos": [
+            "MIERCOLES"
+          ],
+          "gex": 761876.1756,
+          "oi_calls": 14.0,
+          "oi_puts": 4.0
+        },
+        {
+          "vencimiento": "2026-12-10",
+          "productos": [
+            "JUEVES"
+          ],
+          "gex": 1522926.3688,
+          "oi_calls": 29.0,
+          "oi_puts": 6.0
+        },
+        {
+          "vencimiento": "2026-12-11",
+          "productos": [
+            "W2"
+          ],
+          "gex": 15426183.1056,
+          "oi_calls": 280.0,
+          "oi_puts": 27.0
+        },
+        {
+          "vencimiento": "2026-12-14",
+          "productos": [
+            "LUNES"
+          ],
+          "gex": 56501.0583,
+          "oi_calls": 12.0,
+          "oi_puts": 11.0
+        },
+        {
+          "vencimiento": "2026-12-15",
+          "productos": [
+            "MARTES"
+          ],
+          "gex": 52982.8959,
+          "oi_calls": 2.0,
+          "oi_puts": 1.0
+        },
+        {
+          "vencimiento": "2026-12-18",
+          "productos": [
+            "TRIMESTRAL"
+          ],
+          "gex": -9329134.5291,
+          "oi_calls": 695.0,
+          "oi_puts": 894.0
+        }
+      ],
+      "gex_bruta_estructural": 140314774.6235,
+      "categoria": "principal",
+      "zona_desde": 27481.6063,
+      "zona_hasta": 27518.3937,
+      "fusionados": [],
+      "venc_principal": "2026-12-18",
+      "prob_toque": 0.8175,
+      "cex": -16.7076,
+      "vex": 1.2139,
+      "efecto_charm": "refuerza",
+      "confluencia": null,
+      "estado": null,
+      "hora_toque": null,
+      "nota": "",
+      "seguimiento": {
+        "toques": null,
+        "hora_primer_toque": null,
+        "roto": null,
+        "aceptado": null,
+        "excursiones": {
+          "15": {
+            "favor": null,
+            "contra": null
+          },
+          "30": {
+            "favor": null,
+            "contra": null
+          },
+          "60": {
+            "favor": null,
+            "contra": null
+          }
+        }
+      },
+      "muro_corto": [
+        "calls"
+      ],
+      "fiabilidad": {
+        "tipo": "Imán",
+        "local": "positiva",
+        "papel": "techo",
+        "texto": "sin estudio"
+      },
+      "oi_maximo": {
+        "distancia_sigmas": 0.23,
+        "objetivo": true,
+        "tramo": "0.0-0.25",
+        "llegada": null,
+        "control": null,
+        "n": 0
+      },
+      "categoria_visual": "principal",
+      "etiquetas_fiabilidad": [
+        "objetivo · a 0,23σ"
+      ],
+      "codigo_fiabilidad": "O"
+    },
+    {
+      "desde": 27356.1978,
+      "hasta": 27356.1978,
+      "texto": "27.356",
+      "tipos": [
+        "Frontera"
+      ],
+      "notas": [],
+      "oi_calls": null,
+      "oi_puts": null,
+      "gex_neto": null,
+      "gex_abs": null,
+      "gex_calls": null,
+      "gex_puts": null,
+      "gex_0dte": null,
+      "por_vencimiento": null,
+      "venc_principal": null,
+      "gex_bruta_estructural": null,
+      "categoria": "principal",
+      "zona_desde": 27337.8041,
+      "zona_hasta": 27374.5915,
+      "fusionados": [],
+      "prob_toque": 0.8729,
+      "estado": null,
+      "hora_toque": null,
+      "nota": "",
+      "seguimiento": {
+        "toques": null,
+        "hora_primer_toque": null,
+        "roto": null,
+        "aceptado": null,
+        "excursiones": {
+          "15": {
+            "favor": null,
+            "contra": null
+          },
+          "30": {
+            "favor": null,
+            "contra": null
+          },
+          "60": {
+            "favor": null,
+            "contra": null
+          }
+        }
+      },
+      "muro_corto": []
+    },
+    {
+      "desde": 27250.0,
+      "hasta": 27250.0,
+      "texto": "27.250",
+      "tipos": [
+        "OI relevante"
+      ],
+      "notas": [],
+      "oi_calls": 329.0,
+      "oi_puts": 537.0,
+      "gex_neto": -10948836.2438,
+      "gex_abs": 10948836.2438,
+      "gex_calls": 23319196.6648,
+      "gex_puts": -34268032.9086,
+      "gex_0dte": -3608781.5928,
+      "por_vencimiento": [
+        {
+          "vencimiento": "2026-12-03",
+          "productos": [
+            "JUEVES"
+          ],
+          "gex": -3608781.5928,
+          "oi_calls": 22.0,
+          "oi_puts": 39.0
+        },
+        {
+          "vencimiento": "2026-12-04",
+          "productos": [
+            "W1"
+          ],
+          "gex": 253439.9798,
+          "oi_calls": 33.0,
+          "oi_puts": 31.0
+        },
+        {
+          "vencimiento": "2026-12-07",
+          "productos": [
+            "LUNES"
+          ],
+          "gex": 589736.1582,
+          "oi_calls": 10.0,
+          "oi_puts": 4.0
+        },
+        {
+          "vencimiento": "2026-12-08",
+          "productos": [
+            "MARTES"
+          ],
+          "gex": 168120.2578,
+          "oi_calls": 3.0,
+          "oi_puts": 1.0
+        },
+        {
+          "vencimiento": "2026-12-09",
+          "productos": [
+            "MIERCOLES"
+          ],
+          "gex": 143276.5114,
+          "oi_calls": 5.0,
+          "oi_puts": 3.0
+        },
+        {
+          "vencimiento": "2026-12-10",
+          "productos": [
+            "JUEVES"
+          ],
+          "gex": 313776.1514,
+          "oi_calls": 6.0,
+          "oi_puts": 1.0
+        },
+        {
+          "vencimiento": "2026-12-11",
+          "productos": [
+            "W2"
+          ],
+          "gex": 1913413.9222,
+          "oi_calls": 90.0,
+          "oi_puts": 57.0
+        },
+        {
+          "vencimiento": "2026-12-14",
+          "productos": [
+            "LUNES"
+          ],
+          "gex": -269279.0481,
+          "oi_calls": 0.0,
+          "oi_puts": 5.0
+        },
+        {
+          "vencimiento": "2026-12-15",
+          "productos": [
+            "MARTES"
+          ],
+          "gex": 961758.8298,
+          "oi_calls": 20.0,
+          "oi_puts": 1.0
+        },
+        {
+          "vencimiento": "2026-12-18",
+          "productos": [
+            "TRIMESTRAL"
+          ],
+          "gex": -11414297.4134,
+          "oi_calls": 140.0,
+          "oi_puts": 395.0
+        }
+      ],
+      "gex_bruta_estructural": 44638072.0933,
+      "categoria": "menor",
+      "zona_desde": 27231.6063,
+      "zona_hasta": 27268.3937,
+      "fusionados": [],
+      "venc_principal": "2026-12-18",
+      "prob_toque": 0.6528,
+      "cex": -7.1937,
+      "vex": 0.4429,
+      "efecto_charm": null,
+      "confluencia": null,
+      "estado": null,
+      "hora_toque": null,
+      "nota": "",
+      "seguimiento": {
+        "toques": null,
+        "hora_primer_toque": null,
+        "roto": null,
+        "aceptado": null,
+        "excursiones": {
+          "15": {
+            "favor": null,
+            "contra": null
+          },
+          "30": {
+            "favor": null,
+            "contra": null
+          },
+          "60": {
+            "favor": null,
+            "contra": null
+          }
+        }
+      },
+      "muro_corto": [],
+      "fiabilidad": {
+        "tipo": "OI relevante",
+        "local": "negativa",
+        "papel": "suelo",
+        "texto": "sin estudio"
+      },
+      "categoria_visual": "menor",
+      "contexto": "contexto: sin ventaja histórica",
+      "etiquetas_fiabilidad": [],
+      "codigo_fiabilidad": "c"
+    },
+    {
+      "desde": 27200.0,
+      "hasta": 27200.0,
+      "texto": "27.200",
+      "tipos": [
+        "Aceleración"
+      ],
+      "notas": [],
+      "oi_calls": 570.0,
+      "oi_puts": 425.0,
+      "gex_neto": -3453898.8403,
+      "gex_abs": 3453898.8403,
+      "gex_calls": 37475589.774,
+      "gex_puts": -40929488.6143,
+      "gex_0dte": -15036449.3686,
+      "por_vencimiento": [
+        {
+          "vencimiento": "2026-12-03",
+          "productos": [
+            "JUEVES"
+          ],
+          "gex": -15036449.3686,
+          "oi_calls": 35.0,
+          "oi_puts": 125.0
+        },
+        {
+          "vencimiento": "2026-12-04",
+          "productos": [
+            "W1"
+          ],
+          "gex": 0.0,
+          "oi_calls": 74.0,
+          "oi_puts": 74.0
+        },
+        {
+          "vencimiento": "2026-12-07",
+          "productos": [
+            "LUNES"
+          ],
+          "gex": 0.0,
+          "oi_calls": 7.0,
+          "oi_puts": 7.0
+        },
+        {
+          "vencimiento": "2026-12-08",
+          "productos": [
+            "MARTES"
+          ],
+          "gex": -81657.3689,
+          "oi_calls": 1.0,
+          "oi_puts": 2.0
+        },
+        {
+          "vencimiento": "2026-12-09",
+          "productos": [
+            "MIERCOLES"
+          ],
+          "gex": 770207.0821,
+          "oi_calls": 12.0,
+          "oi_puts": 1.0
+        },
+        {
+          "vencimiento": "2026-12-10",
+          "productos": [
+            "JUEVES"
+          ],
+          "gex": 123186.9907,
+          "oi_calls": 2.0,
+          "oi_puts": 0.0
+        },
+        {
+          "vencimiento": "2026-12-11",
+          "productos": [
+            "W2"
+          ],
+          "gex": 2564576.9129,
+          "oi_calls": 79.0,
+          "oi_puts": 34.0
+        },
+        {
+          "vencimiento": "2026-12-14",
+          "productos": [
+            "LUNES"
+          ],
+          "gex": 264990.2259,
+          "oi_calls": 5.0,
+          "oi_puts": 0.0
+        },
+        {
+          "vencimiento": "2026-12-15",
+          "productos": [
+            "MARTES"
+          ],
+          "gex": -149650.1995,
+          "oi_calls": 2.0,
+          "oi_puts": 5.0
+        },
+        {
+          "vencimiento": "2026-12-18",
+          "productos": [
+            "TRIMESTRAL"
+          ],
+          "gex": 8090896.8851,
+          "oi_calls": 353.0,
+          "oi_puts": 177.0
+        }
+      ],
+      "gex_bruta_estructural": 51673612.8441,
+      "categoria": "secundario",
+      "zona_desde": 27181.6063,
+      "zona_hasta": 27218.3937,
+      "fusionados": [],
+      "venc_principal": "2026-12-18",
+      "prob_toque": 0.5574,
+      "cex": -38.7921,
+      "vex": 0.3134,
+      "efecto_charm": null,
+      "confluencia": null,
+      "estado": null,
+      "hora_toque": null,
+      "nota": "",
+      "seguimiento": {
+        "toques": null,
+        "hora_primer_toque": null,
+        "roto": null,
+        "aceptado": null,
+        "excursiones": {
+          "15": {
+            "favor": null,
+            "contra": null
+          },
+          "30": {
+            "favor": null,
+            "contra": null
+          },
+          "60": {
+            "favor": null,
+            "contra": null
+          }
+        }
+      },
+      "muro_corto": [],
+      "fiabilidad": {
+        "tipo": "Aceleración",
+        "local": "negativa",
+        "papel": "suelo",
+        "texto": "sin estudio"
+      },
+      "categoria_visual": "menor",
+      "contexto": "contexto: sin ventaja histórica",
+      "etiquetas_fiabilidad": [],
+      "codigo_fiabilidad": "c"
+    },
+    {
+      "desde": 27100.0,
+      "hasta": 27100.0,
+      "texto": "27.100",
+      "tipos": [
+        "OI relevante"
+      ],
+      "notas": [],
+      "oi_calls": 427.0,
+      "oi_puts": 481.0,
+      "gex_neto": -15541846.689,
+      "gex_abs": 15541846.689,
+      "gex_calls": 24009000.2273,
+      "gex_puts": -39550846.9163,
+      "gex_0dte": -8588222.5019,
+      "por_vencimiento": [
+        {
+          "vencimiento": "2026-12-03",
+          "productos": [
+            "JUEVES"
+          ],
+          "gex": -8588222.5019,
+          "oi_calls": 20.0,
+          "oi_puts": 116.0
+        },
+        {
+          "vencimiento": "2026-12-04",
+          "productos": [
+            "W1"
+          ],
+          "gex": -12332354.3289,
+          "oi_calls": 60.0,
+          "oi_puts": 180.0
+        },
+        {
+          "vencimiento": "2026-12-07",
+          "productos": [
+            "LUNES"
+          ],
+          "gex": -3530437.5879,
+          "oi_calls": 4.0,
+          "oi_puts": 45.0
+        },
+        {
+          "vencimiento": "2026-12-08",
+          "productos": [
+            "MARTES"
+          ],
+          "gex": -152079.4585,
+          "oi_calls": 1.0,
+          "oi_puts": 3.0
+        },
+        {
+          "vencimiento": "2026-12-09",
+          "productos": [
+            "MIERCOLES"
+          ],
+          "gex": -66219.555,
+          "oi_calls": 0.0,
+          "oi_puts": 1.0
+        },
+        {
+          "vencimiento": "2026-12-10",
+          "productos": [
+            "JUEVES"
+          ],
+          "gex": 0.0,
+          "oi_calls": 0.0,
+          "oi_puts": 0.0
+        },
+        {
+          "vencimiento": "2026-12-11",
+          "productos": [
+            "W2"
+          ],
+          "gex": 1368031.7131,
+          "oi_calls": 81.0,
+          "oi_puts": 56.0
+        },
+        {
+          "vencimiento": "2026-12-14",
+          "productos": [
+            "LUNES"
+          ],
+          "gex": 51064.2202,
+          "oi_calls": 1.0,
+          "oi_puts": 0.0
+        },
+        {
+          "vencimiento": "2026-12-15",
+          "productos": [
+            "MARTES"
+          ],
+          "gex": -96384.4746,
+          "oi_calls": 0.0,
+          "oi_puts": 2.0
+        },
+        {
+          "vencimiento": "2026-12-18",
+          "productos": [
+            "TRIMESTRAL"
+          ],
+          "gex": 7804755.2845,
+          "oi_calls": 260.0,
+          "oi_puts": 78.0
+        }
+      ],
+      "gex_bruta_estructural": 51393198.5993,
+      "categoria": "secundario",
+      "zona_desde": 27081.6063,
+      "zona_hasta": 27118.3937,
+      "fusionados": [],
+      "venc_principal": "2026-12-18",
+      "prob_toque": 0.3891,
+      "cex": -44.1646,
+      "vex": 1.4811,
+      "efecto_charm": null,
+      "confluencia": null,
+      "estado": null,
+      "hora_toque": null,
+      "nota": "",
+      "seguimiento": {
+        "toques": null,
+        "hora_primer_toque": null,
+        "roto": null,
+        "aceptado": null,
+        "excursiones": {
+          "15": {
+            "favor": null,
+            "contra": null
+          },
+          "30": {
+            "favor": null,
+            "contra": null
+          },
+          "60": {
+            "favor": null,
+            "contra": null
+          }
+        }
+      },
+      "muro_corto": [],
+      "fiabilidad": {
+        "tipo": "OI relevante",
+        "local": "negativa",
+        "papel": "suelo",
+        "texto": "sin estudio"
+      },
+      "categoria_visual": "menor",
+      "contexto": "contexto: sin ventaja histórica",
+      "etiquetas_fiabilidad": [],
+      "codigo_fiabilidad": "c"
+    },
+    {
+      "desde": 27000.0,
+      "hasta": 27000.0,
+      "texto": "27.000",
+      "tipos": [
+        "Aceleración",
+        "Muro de puts"
+      ],
+      "notas": [],
+      "oi_calls": 1892.0,
+      "oi_puts": 2733.0,
+      "gex_neto": -36004669.7464,
+      "gex_abs": 36004669.7464,
+      "gex_calls": 92060017.8235,
+      "gex_puts": -128064687.5699,
+      "gex_0dte": -4682328.7935,
+      "por_vencimiento": [
+        {
+          "vencimiento": "2026-12-03",
+          "productos": [
+            "JUEVES"
+          ],
+          "gex": -4682328.7935,
+          "oi_calls": 97.0,
+          "oi_puts": 212.0
+        },
+        {
+          "vencimiento": "2026-12-04",
+          "productos": [
+            "W1"
+          ],
+          "gex": -7342809.2812,
+          "oi_calls": 191.0,
+          "oi_puts": 277.0
+        },
+        {
+          "vencimiento": "2026-12-07",
+          "productos": [
+            "LUNES"
+          ],
+          "gex": 153574.5607,
+          "oi_calls": 30.0,
+          "oi_puts": 28.0
+        },
+        {
+          "vencimiento": "2026-12-08",
+          "productos": [
+            "MARTES"
+          ],
+          "gex": -1601695.8598,
+          "oi_calls": 0.0,
+          "oi_puts": 23.0
+        },
+        {
+          "vencimiento": "2026-12-09",
+          "productos": [
+            "MIERCOLES"
+          ],
+          "gex": 3654617.2562,
+          "oi_calls": 63.0,
+          "oi_puts": 4.0
+        },
+        {
+          "vencimiento": "2026-12-10",
+          "productos": [
+            "JUEVES"
+          ],
+          "gex": 613380.1548,
+          "oi_calls": 16.0,
+          "oi_puts": 5.0
+        },
+        {
+          "vencimiento": "2026-12-11",
+          "productos": [
+            "W2"
+          ],
+          "gex": 8549719.9171,
+          "oi_calls": 252.0,
+          "oi_puts": 88.0
+        },
+        {
+          "vencimiento": "2026-12-14",
+          "productos": [
+            "LUNES"
+          ],
+          "gex": 146486.0674,
+          "oi_calls": 8.0,
+          "oi_puts": 5.0
+        },
+        {
+          "vencimiento": "2026-12-15",
+          "productos": [
+            "MARTES"
+          ],
+          "gex": -231477.15,
+          "oi_calls": 0.0,
+          "oi_puts": 5.0
+        },
+        {
+          "vencimiento": "2026-12-18",
+          "productos": [
+            "TRIMESTRAL"
+          ],
+          "gex": -35264136.618,
+          "oi_calls": 1235.0,
+          "oi_puts": 2086.0
+        }
+      ],
+      "gex_bruta_estructural": 207543491.5047,
+      "categoria": "principal",
+      "zona_desde": 26981.6063,
+      "zona_hasta": 27018.3937,
+      "fusionados": [],
+      "venc_principal": "2026-12-18",
+      "prob_toque": 0.2557,
+      "cex": -33.1859,
+      "vex": 3.9388,
+      "efecto_charm": "refuerza",
+      "confluencia": null,
+      "estado": null,
+      "hora_toque": null,
+      "nota": "",
+      "seguimiento": {
+        "toques": null,
+        "hora_primer_toque": null,
+        "roto": null,
+        "aceptado": null,
+        "excursiones": {
+          "15": {
+            "favor": null,
+            "contra": null
+          },
+          "30": {
+            "favor": null,
+            "contra": null
+          },
+          "60": {
+            "favor": null,
+            "contra": null
+          }
+        }
+      },
+      "muro_corto": [],
+      "fiabilidad": {
+        "tipo": "Muro de puts",
+        "local": "negativa",
+        "papel": "suelo",
+        "texto": "sin estudio"
+      },
+      "estado_muro": "ruptura",
+      "categoria_visual": "principal",
+      "etiquetas_fiabilidad": [],
+      "codigo_fiabilidad": "-"
+    },
+    {
+      "desde": 26750.0,
+      "hasta": 26750.0,
+      "texto": "26.750",
+      "tipos": [
+        "Aceleración"
+      ],
+      "notas": [],
+      "oi_calls": 69.0,
+      "oi_puts": 1001.0,
+      "gex_neto": -35992788.8214,
+      "gex_abs": 35992788.8214,
+      "gex_calls": 2725873.9097,
+      "gex_puts": -38718662.7311,
+      "gex_0dte": -75036.3499,
+      "por_vencimiento": [
+        {
+          "vencimiento": "2026-12-03",
+          "productos": [
+            "JUEVES"
+          ],
+          "gex": -75036.3499,
+          "oi_calls": 6.0,
+          "oi_puts": 30.0
+        },
+        {
+          "vencimiento": "2026-12-04",
+          "productos": [
+            "W1"
+          ],
+          "gex": -5253178.6767,
+          "oi_calls": 29.0,
+          "oi_puts": 140.0
+        },
+        {
+          "vencimiento": "2026-12-07",
+          "productos": [
+            "LUNES"
+          ],
+          "gex": -851968.5004,
+          "oi_calls": 0.0,
+          "oi_puts": 16.0
+        },
+        {
+          "vencimiento": "2026-12-08",
+          "productos": [
+            "MARTES"
+          ],
+          "gex": -737644.9423,
+          "oi_calls": 0.0,
+          "oi_puts": 14.0
+        },
+        {
+          "vencimiento": "2026-12-09",
+          "productos": [
+            "MIERCOLES"
+          ],
+          "gex": -100167.6948,
+          "oi_calls": 0.0,
+          "oi_puts": 2.0
+        },
+        {
+          "vencimiento": "2026-12-10",
+          "productos": [
+            "JUEVES"
+          ],
+          "gex": -798909.0145,
+          "oi_calls": 0.0,
+          "oi_puts": 17.0
+        },
+        {
+          "vencimiento": "2026-12-11",
+          "productos": [
+            "W2"
+          ],
+          "gex": -1209608.5287,
+          "oi_calls": 8.0,
+          "oi_puts": 35.0
+        },
+        {
+          "vencimiento": "2026-12-14",
+          "productos": [
+            "LUNES"
+          ],
+          "gex": 0.0,
+          "oi_calls": 1.0,
+          "oi_puts": 1.0
+        },
+        {
+          "vencimiento": "2026-12-15",
+          "productos": [
+            "MARTES"
+          ],
+          "gex": -449637.87,
+          "oi_calls": 0.0,
+          "oi_puts": 11.0
+        },
+        {
+          "vencimiento": "2026-12-18",
+          "productos": [
+            "TRIMESTRAL"
+          ],
+          "gex": -26516637.244,
+          "oi_calls": 25.0,
+          "oi_puts": 735.0
+        }
+      ],
+      "gex_bruta_estructural": 41331982.1159,
+      "categoria": "menor",
+      "zona_desde": 26731.6063,
+      "zona_hasta": 26768.3937,
+      "fusionados": [],
+      "venc_principal": "2026-12-18",
+      "prob_toque": 0.0673,
+      "cex": -17.1146,
+      "vex": 6.2145,
+      "efecto_charm": null,
+      "confluencia": null,
+      "estado": null,
+      "hora_toque": null,
+      "nota": "",
+      "seguimiento": {
+        "toques": null,
+        "hora_primer_toque": null,
+        "roto": null,
+        "aceptado": null,
+        "excursiones": {
+          "15": {
+            "favor": null,
+            "contra": null
+          },
+          "30": {
+            "favor": null,
+            "contra": null
+          },
+          "60": {
+            "favor": null,
+            "contra": null
+          }
+        }
+      },
+      "muro_corto": [],
+      "fiabilidad": {
+        "tipo": "Aceleración",
+        "local": "negativa",
+        "papel": "suelo",
+        "texto": "sin estudio"
+      },
+      "categoria_visual": "menor",
+      "contexto": "contexto: sin ventaja histórica",
+      "etiquetas_fiabilidad": [],
+      "codigo_fiabilidad": "c"
+    }
+  ],
+  "niveles_extendidos": [
+    {
+      "desde": 28500.0,
+      "hasta": 28500.0,
+      "texto": "28.500",
+      "tipos": [
+        "Muro de calls"
+      ],
+      "notas": [],
+      "oi_calls": 2298.0,
+      "oi_puts": 879.0,
+      "gex_neto": 42204529.0136,
+      "gex_abs": 42204529.0136,
+      "gex_calls": 72065549.7982,
+      "gex_puts": -29861020.7846,
+      "gex_0dte": 1.7455,
+      "por_vencimiento": [
+        {
+          "vencimiento": "2026-12-03",
+          "productos": [
+            "JUEVES"
+          ],
+          "gex": 1.7455,
+          "oi_calls": 69.0,
+          "oi_puts": 0.0
+        },
+        {
+          "vencimiento": "2026-12-04",
+          "productos": [
+            "W1"
+          ],
+          "gex": 165013.7353,
+          "oi_calls": 96.0,
+          "oi_puts": 12.0
+        },
+        {
+          "vencimiento": "2026-12-07",
+          "productos": [
+            "LUNES"
+          ],
+          "gex": 170376.7562,
+          "oi_calls": 19.0,
+          "oi_puts": 1.0
+        },
+        {
+          "vencimiento": "2026-12-08",
+          "productos": [
+            "MARTES"
+          ],
+          "gex": 293830.0555,
+          "oi_calls": 22.0,
+          "oi_puts": 5.0
+        },
+        {
+          "vencimiento": "2026-12-09",
+          "productos": [
+            "MIERCOLES"
+          ],
+          "gex": 1582473.4415,
+          "oi_calls": 62.0,
+          "oi_puts": 0.0
+        },
+        {
+          "vencimiento": "2026-12-10",
+          "productos": [
+            "JUEVES"
+          ],
+          "gex": 2557655.1694,
+          "oi_calls": 88.0,
+          "oi_puts": 5.0
+        },
+        {
+          "vencimiento": "2026-12-11",
+          "productos": [
+            "W2"
+          ],
+          "gex": 1613498.6291,
+          "oi_calls": 53.0,
+          "oi_puts": 4.0
+        },
+        {
+          "vencimiento": "2026-12-14",
+          "productos": [
+            "LUNES"
+          ],
+          "gex": 3656454.2455,
+          "oi_calls": 107.0,
+          "oi_puts": 0.0
+        },
+        {
+          "vencimiento": "2026-12-15",
+          "productos": [
+            "MARTES"
+          ],
+          "gex": 3850346.1712,
+          "oi_calls": 111.0,
+          "oi_puts": 0.0
+        },
+        {
+          "vencimiento": "2026-12-18",
+          "productos": [
+            "TRIMESTRAL"
+          ],
+          "gex": 28314879.0645,
+          "oi_calls": 1671.0,
+          "oi_puts": 852.0
+        }
+      ],
+      "gex_bruta_estructural": 101926568.8374,
+      "categoria": "principal",
+      "zona_desde": 28481.6063,
+      "zona_hasta": 28518.3937,
+      "fusionados": [],
+      "venc_principal": "2026-12-18",
+      "prob_toque": 0.0038,
+      "cex": -17.6563,
+      "vex": 15.2373,
+      "efecto_charm": "debilita",
+      "confluencia": null,
+      "estado": null,
+      "hora_toque": null,
+      "nota": "",
+      "seguimiento": {
+        "toques": null,
+        "hora_primer_toque": null,
+        "roto": null,
+        "aceptado": null,
+        "excursiones": {
+          "15": {
+            "favor": null,
+            "contra": null
+          },
+          "30": {
+            "favor": null,
+            "contra": null
+          },
+          "60": {
+            "favor": null,
+            "contra": null
+          }
+        }
+      },
+      "extendido": true,
+      "fiabilidad": {
+        "tipo": "Muro de calls",
+        "local": "positiva",
+        "papel": "techo",
+        "texto": "sin estudio"
+      },
+      "estado_muro": "fiable",
+      "categoria_visual": "principal",
+      "etiquetas_fiabilidad": [],
+      "codigo_fiabilidad": "-"
+    },
+    {
+      "desde": 26500.0,
+      "hasta": 26500.0,
+      "texto": "26.500",
+      "tipos": [
+        "Aceleración"
+      ],
+      "notas": [],
+      "oi_calls": 817.0,
+      "oi_puts": 1598.0,
+      "gex_neto": -22723614.5072,
+      "gex_abs": 22723614.5072,
+      "gex_calls": 24538022.8827,
+      "gex_puts": -47261637.3899,
+      "gex_0dte": -2734.2016,
+      "por_vencimiento": [
+        {
+          "vencimiento": "2026-12-03",
+          "productos": [
+            "JUEVES"
+          ],
+          "gex": -2734.2016,
+          "oi_calls": 99.0,
+          "oi_puts": 121.0
+        },
+        {
+          "vencimiento": "2026-12-04",
+          "productos": [
+            "W1"
+          ],
+          "gex": -2741018.4727,
+          "oi_calls": 71.0,
+          "oi_puts": 190.0
+        },
+        {
+          "vencimiento": "2026-12-07",
+          "productos": [
+            "LUNES"
+          ],
+          "gex": -813379.0923,
+          "oi_calls": 7.0,
+          "oi_puts": 31.0
+        },
+        {
+          "vencimiento": "2026-12-08",
+          "productos": [
+            "MARTES"
+          ],
+          "gex": -1006572.0857,
+          "oi_calls": 0.0,
+          "oi_puts": 27.0
+        },
+        {
+          "vencimiento": "2026-12-09",
+          "productos": [
+            "MIERCOLES"
+          ],
+          "gex": 38389.3026,
+          "oi_calls": 1.0,
+          "oi_puts": 0.0
+        },
+        {
+          "vencimiento": "2026-12-10",
+          "productos": [
+            "JUEVES"
+          ],
+          "gex": -265430.8281,
+          "oi_calls": 1.0,
+          "oi_puts": 8.0
+        },
+        {
+          "vencimiento": "2026-12-11",
+          "productos": [
+            "W2"
+          ],
+          "gex": 11353165.7215,
+          "oi_calls": 376.0,
+          "oi_puts": 70.0
+        },
+        {
+          "vencimiento": "2026-12-14",
+          "productos": [
+            "LUNES"
+          ],
+          "gex": -396035.9216,
+          "oi_calls": 2.0,
+          "oi_puts": 13.0
+        },
+        {
+          "vencimiento": "2026-12-15",
+          "productos": [
+            "MARTES"
+          ],
+          "gex": -35092.7634,
+          "oi_calls": 0.0,
+          "oi_puts": 1.0
+        },
+        {
+          "vencimiento": "2026-12-18",
+          "productos": [
+            "TRIMESTRAL"
+          ],
+          "gex": -28854906.1657,
+          "oi_calls": 260.0,
+          "oi_puts": 1137.0
+        }
+      ],
+      "gex_bruta_estructural": 71772318.2565,
+      "categoria": "secundario",
+      "zona_desde": 26481.6063,
+      "zona_hasta": 26518.3937,
+      "fusionados": [],
+      "venc_principal": "2026-12-18",
+      "prob_toque": 0.0114,
+      "cex": -11.1741,
+      "vex": 5.3182,
+      "efecto_charm": null,
+      "confluencia": null,
+      "estado": null,
+      "hora_toque": null,
+      "nota": "",
+      "seguimiento": {
+        "toques": null,
+        "hora_primer_toque": null,
+        "roto": null,
+        "aceptado": null,
+        "excursiones": {
+          "15": {
+            "favor": null,
+            "contra": null
+          },
+          "30": {
+            "favor": null,
+            "contra": null
+          },
+          "60": {
+            "favor": null,
+            "contra": null
+          }
+        }
+      },
+      "extendido": true,
+      "fiabilidad": {
+        "tipo": "Aceleración",
+        "local": "negativa",
+        "papel": "suelo",
+        "texto": "sin estudio"
+      },
+      "categoria_visual": "menor",
+      "contexto": "contexto: sin ventaja histórica",
+      "etiquetas_fiabilidad": [],
+      "codigo_fiabilidad": "c"
+    },
+    {
+      "desde": 26000.0,
+      "hasta": 26000.0,
+      "texto": "26.000",
+      "tipos": [
+        "Aceleración",
+        "Muro de puts"
+      ],
+      "notas": [],
+      "oi_calls": 306.0,
+      "oi_puts": 2467.0,
+      "gex_neto": -42469556.1744,
+      "gex_abs": 42469556.1744,
+      "gex_calls": 6253441.312,
+      "gex_puts": -48722997.4864,
+      "gex_0dte": -60.799,
+      "por_vencimiento": [
+        {
+          "vencimiento": "2026-12-03",
+          "productos": [
+            "JUEVES"
+          ],
+          "gex": -60.799,
+          "oi_calls": 3.0,
+          "oi_puts": 138.0
+        },
+        {
+          "vencimiento": "2026-12-04",
+          "productos": [
+            "W1"
+          ],
+          "gex": -1098626.3083,
+          "oi_calls": 52.0,
+          "oi_puts": 325.0
+        },
+        {
+          "vencimiento": "2026-12-07",
+          "productos": [
+            "LUNES"
+          ],
+          "gex": -623602.546,
+          "oi_calls": 0.0,
+          "oi_puts": 54.0
+        },
+        {
+          "vencimiento": "2026-12-08",
+          "productos": [
+            "MARTES"
+          ],
+          "gex": -230026.5534,
+          "oi_calls": 3.0,
+          "oi_puts": 17.0
+        },
+        {
+          "vencimiento": "2026-12-09",
+          "productos": [
+            "MIERCOLES"
+          ],
+          "gex": -665851.7179,
+          "oi_calls": 1.0,
+          "oi_puts": 34.0
+        },
+        {
+          "vencimiento": "2026-12-10",
+          "productos": [
+            "JUEVES"
+          ],
+          "gex": -834354.1121,
+          "oi_calls": 0.0,
+          "oi_puts": 37.0
+        },
+        {
+          "vencimiento": "2026-12-11",
+          "productos": [
+            "W2"
+          ],
+          "gex": -2916177.0904,
+          "oi_calls": 8.0,
+          "oi_puts": 132.0
+        },
+        {
+          "vencimiento": "2026-12-14",
+          "productos": [
+            "LUNES"
+          ],
+          "gex": -120516.0237,
+          "oi_calls": 2.0,
+          "oi_puts": 7.0
+        },
+        {
+          "vencimiento": "2026-12-15",
+          "productos": [
+            "MARTES"
+          ],
+          "gex": -170055.3277,
+          "oi_calls": 0.0,
+          "oi_puts": 7.0
+        },
+        {
+          "vencimiento": "2026-12-18",
+          "productos": [
+            "TRIMESTRAL"
+          ],
+          "gex": -35810285.696,
+          "oi_calls": 237.0,
+          "oi_puts": 1716.0
+        }
+      ],
+      "gex_bruta_estructural": 54976375.2972,
+      "categoria": "principal",
+      "zona_desde": 25981.6063,
+      "zona_hasta": 26018.3937,
+      "fusionados": [],
+      "venc_principal": "2026-12-18",
+      "prob_toque": 0.0001,
+      "cex": -24.854,
+      "vex": 14.5616,
+      "efecto_charm": "refuerza",
+      "confluencia": null,
+      "estado": null,
+      "hora_toque": null,
+      "nota": "",
+      "seguimiento": {
+        "toques": null,
+        "hora_primer_toque": null,
+        "roto": null,
+        "aceptado": null,
+        "excursiones": {
+          "15": {
+            "favor": null,
+            "contra": null
+          },
+          "30": {
+            "favor": null,
+            "contra": null
+          },
+          "60": {
+            "favor": null,
+            "contra": null
+          }
+        }
+      },
+      "extendido": true,
+      "fiabilidad": {
+        "tipo": "Muro de puts",
+        "local": "negativa",
+        "papel": "suelo",
+        "texto": "sin estudio"
+      },
+      "estado_muro": "ruptura",
+      "categoria_visual": "principal",
+      "etiquetas_fiabilidad": [],
+      "codigo_fiabilidad": "-"
+    }
+  ],
+  "graficos": {
+    "mapa_0dte": [
+      {
+        "tramo": 26675.0,
+        "call": 17567.6827,
+        "put": -47900.2337,
+        "neto": -30332.551
+      },
+      {
+        "tramo": 26700.0,
+        "call": 22366.6355,
+        "put": -155636.7683,
+        "neto": -133270.1329
+      },
+      {
+        "tramo": 26725.0,
+        "call": 14898.3193,
+        "put": -174771.1786,
+        "neto": -159872.8593
+      },
+      {
+        "tramo": 26750.0,
+        "call": 18759.0875,
+        "put": -200912.0197,
+        "neto": -182152.9322
+      },
+      {
+        "tramo": 26775.0,
+        "call": 12423.3374,
+        "put": -216737.7409,
+        "neto": -204314.4034
+      },
+      {
+        "tramo": 26800.0,
+        "call": 44236.7105,
+        "put": -379587.0223,
+        "neto": -335350.3118
+      },
+      {
+        "tramo": 26825.0,
+        "call": 44338.1413,
+        "put": -421047.114,
+        "neto": -376708.9727
+      },
+      {
+        "tramo": 26850.0,
+        "call": 85819.7415,
+        "put": -448955.9612,
+        "neto": -363136.2197
+      },
+      {
+        "tramo": 26875.0,
+        "call": 93839.4495,
+        "put": -620334.9617,
+        "neto": -526495.5123
+      },
+      {
+        "tramo": 26900.0,
+        "call": 376437.8752,
+        "put": -1194968.1376,
+        "neto": -818530.2624
+      },
+      {
+        "tramo": 26925.0,
+        "call": 132798.878,
+        "put": -824906.3718,
+        "neto": -692107.4938
+      },
+      {
+        "tramo": 26950.0,
+        "call": 659351.6054,
+        "put": -1067184.4599,
+        "neto": -407832.8545
+      },
+      {
+        "tramo": 26975.0,
+        "call": 267012.8181,
+        "put": -616048.8723,
+        "neto": -349036.0542
+      },
+      {
+        "tramo": 27000.0,
+        "call": 4279492.2177,
+        "put": -8989899.9944,
+        "neto": -4710407.7768
+      },
+      {
+        "tramo": 27025.0,
+        "call": 360992.6433,
+        "put": -2007289.6699,
+        "neto": -1646297.0266
+      },
+      {
+        "tramo": 27050.0,
+        "call": 690945.7607,
+        "put": -2370232.4873,
+        "neto": -1679286.7266
+      },
+      {
+        "tramo": 27075.0,
+        "call": 613184.5015,
+        "put": -2672704.994,
+        "neto": -2059520.4925
+      },
+      {
+        "tramo": 27100.0,
+        "call": 1994695.6247,
+        "put": -13171567.603,
+        "neto": -11176871.9782
+      },
+      {
+        "tramo": 27125.0,
+        "call": 1722248.7597,
+        "put": -2543387.7239,
+        "neto": -821138.9643
+      },
+      {
+        "tramo": 27150.0,
+        "call": 5180719.0202,
+        "put": -6382559.2111,
+        "neto": -1201840.1909
+      },
+      {
+        "tramo": 27175.0,
+        "call": 2103969.3165,
+        "put": -8099537.4323,
+        "neto": -5995568.1158
+      },
+      {
+        "tramo": 27200.0,
+        "call": 6578663.0554,
+        "put": -25595848.558,
+        "neto": -19017185.5026
+      },
+      {
+        "tramo": 27225.0,
+        "call": 5300824.1719,
+        "put": -7390989.5085,
+        "neto": -2090165.3366
+      },
+      {
+        "tramo": 27250.0,
+        "call": 6237065.5402,
+        "put": -11625230.4167,
+        "neto": -5388164.8765
+      },
+      {
+        "tramo": 27275.0,
+        "call": 4320804.1106,
+        "put": -8880548.8817,
+        "neto": -4559744.771
+      },
+      {
+        "tramo": 27300.0,
+        "call": 19035087.4546,
+        "put": -46242681.7054,
+        "neto": -27207594.2507
+      },
+      {
+        "tramo": 27325.0,
+        "call": 12189588.1212,
+        "put": -15796672.9125,
+        "neto": -3607084.7913
+      },
+      {
+        "tramo": 27350.0,
+        "call": 8828538.8405,
+        "put": -12313672.174,
+        "neto": -3485133.3335
+      },
+      {
+        "tramo": 27375.0,
+        "call": 8544751.2052,
+        "put": -7923297.4945,
+        "neto": 621453.7107
+      },
+      {
+        "tramo": 27400.0,
+        "call": 29578103.2255,
+        "put": -41061182.7939,
+        "neto": -11483079.5685
+      },
+      {
+        "tramo": 27425.0,
+        "call": 10673638.6657,
+        "put": -7847555.7615,
+        "neto": 2826082.9042
+      },
+      {
+        "tramo": 27450.0,
+        "call": 18618738.8109,
+        "put": -17626253.3789,
+        "neto": 992485.432
+      },
+      {
+        "tramo": 27475.0,
+        "call": 18578972.5786,
+        "put": -9333797.9354,
+        "neto": 9245174.6432
+      },
+      {
+        "tramo": 27500.0,
+        "call": 43305877.3904,
+        "put": -30002193.977,
+        "neto": 13303683.4134
+      },
+      {
+        "tramo": 27525.0,
+        "call": 13404786.2241,
+        "put": -5654224.7843,
+        "neto": 7750561.4399
+      },
+      {
+        "tramo": 27550.0,
+        "call": 17359378.3613,
+        "put": -3937084.5892,
+        "neto": 13422293.7721
+      },
+      {
+        "tramo": 27575.0,
+        "call": 8775720.6688,
+        "put": -450036.9574,
+        "neto": 8325683.7115
+      },
+      {
+        "tramo": 27600.0,
+        "call": 35810966.2564,
+        "put": -6133369.9113,
+        "neto": 29677596.3451
+      },
+      {
+        "tramo": 27650.0,
+        "call": 5573550.1055,
+        "put": -428734.6235,
+        "neto": 5144815.482
+      },
+      {
+        "tramo": 27700.0,
+        "call": 15833922.368,
+        "put": -843226.635,
+        "neto": 14990695.733
+      },
+      {
+        "tramo": 27750.0,
+        "call": 3142198.6804,
+        "put": -55126.2926,
+        "neto": 3087072.3877
+      },
+      {
+        "tramo": 27800.0,
+        "call": 2147404.0264,
+        "put": -29018.9733,
+        "neto": 2118385.053
+      },
+      {
+        "tramo": 27850.0,
+        "call": 280608.5219,
+        "put": 0.0,
+        "neto": 280608.5219
+      },
+      {
+        "tramo": 27900.0,
+        "call": 371259.7071,
+        "put": -47061.0896,
+        "neto": 324198.6174
+      },
+      {
+        "tramo": 27950.0,
+        "call": 55677.1868,
+        "put": 0.0,
+        "neto": 55677.1868
+      },
+      {
+        "tramo": 28000.0,
+        "call": 27231.0284,
+        "put": -1738.1507,
+        "neto": 25492.8776
+      },
+      {
+        "tramo": 28050.0,
+        "call": 10593.8437,
+        "put": 0.0,
+        "neto": 10593.8437
+      },
+      {
+        "tramo": 28100.0,
+        "call": 5684.1653,
+        "put": 0.0,
+        "neto": 5684.1653
+      },
+      {
+        "tramo": 28150.0,
+        "call": 605.7793,
+        "put": 0.0,
+        "neto": 605.7793
+      }
+    ],
+    "oi_tramos": [
+      {
+        "tramo": 26675.0,
+        "call": 3.0,
+        "put": 30.0,
+        "neto": 33.0
+      },
+      {
+        "tramo": 26700.0,
+        "call": 231.0,
+        "put": 384.0,
+        "neto": 615.0
+      },
+      {
+        "tramo": 26725.0,
+        "call": 17.0,
+        "put": 103.0,
+        "neto": 120.0
+      },
+      {
+        "tramo": 26750.0,
+        "call": 76.0,
+        "put": 1041.0,
+        "neto": 1117.0
+      },
+      {
+        "tramo": 26775.0,
+        "call": 12.0,
+        "put": 74.0,
+        "neto": 86.0
+      },
+      {
+        "tramo": 26800.0,
+        "call": 147.0,
+        "put": 575.0,
+        "neto": 722.0
+      },
+      {
+        "tramo": 26825.0,
+        "call": 15.0,
+        "put": 81.0,
+        "neto": 96.0
+      },
+      {
+        "tramo": 26850.0,
+        "call": 64.0,
+        "put": 220.0,
+        "neto": 284.0
+      },
+      {
+        "tramo": 26875.0,
+        "call": 18.0,
+        "put": 91.0,
+        "neto": 109.0
+      },
+      {
+        "tramo": 26900.0,
+        "call": 205.0,
+        "put": 459.0,
+        "neto": 664.0
+      },
+      {
+        "tramo": 26925.0,
+        "call": 19.0,
+        "put": 80.0,
+        "neto": 99.0
+      },
+      {
+        "tramo": 26950.0,
+        "call": 80.0,
+        "put": 175.0,
+        "neto": 255.0
+      },
+      {
+        "tramo": 26975.0,
+        "call": 343.0,
+        "put": 358.0,
+        "neto": 701.0
+      },
+      {
+        "tramo": 27000.0,
+        "call": 1911.0,
+        "put": 2794.0,
+        "neto": 4705.0
+      },
+      {
+        "tramo": 27025.0,
+        "call": 27.0,
+        "put": 108.0,
+        "neto": 135.0
+      },
+      {
+        "tramo": 27050.0,
+        "call": 138.0,
+        "put": 142.0,
+        "neto": 280.0
+      },
+      {
+        "tramo": 27075.0,
+        "call": 30.0,
+        "put": 68.0,
+        "neto": 98.0
+      },
+      {
+        "tramo": 27100.0,
+        "call": 442.0,
+        "put": 532.0,
+        "neto": 974.0
+      },
+      {
+        "tramo": 27125.0,
+        "call": 33.0,
+        "put": 60.0,
+        "neto": 93.0
+      },
+      {
+        "tramo": 27150.0,
+        "call": 143.0,
+        "put": 223.0,
+        "neto": 366.0
+      },
+      {
+        "tramo": 27175.0,
+        "call": 62.0,
+        "put": 103.0,
+        "neto": 165.0
+      },
+      {
+        "tramo": 27200.0,
+        "call": 591.0,
+        "put": 480.0,
+        "neto": 1071.0
+      },
+      {
+        "tramo": 27225.0,
+        "call": 57.0,
+        "put": 72.0,
+        "neto": 129.0
+      },
+      {
+        "tramo": 27250.0,
+        "call": 391.0,
+        "put": 566.0,
+        "neto": 957.0
+      },
+      {
+        "tramo": 27275.0,
+        "call": 72.0,
+        "put": 56.0,
+        "neto": 128.0
+      },
+      {
+        "tramo": 27300.0,
+        "call": 259.0,
+        "put": 528.0,
+        "neto": 787.0
+      },
+      {
+        "tramo": 27325.0,
+        "call": 91.0,
+        "put": 100.0,
+        "neto": 191.0
+      },
+      {
+        "tramo": 27350.0,
+        "call": 177.0,
+        "put": 127.0,
+        "neto": 304.0
+      },
+      {
+        "tramo": 27375.0,
+        "call": 57.0,
+        "put": 58.0,
+        "neto": 115.0
+      },
+      {
+        "tramo": 27400.0,
+        "call": 327.0,
+        "put": 351.0,
+        "neto": 678.0
+      },
+      {
+        "tramo": 27425.0,
+        "call": 79.0,
+        "put": 55.0,
+        "neto": 134.0
+      },
+      {
+        "tramo": 27450.0,
+        "call": 226.0,
+        "put": 188.0,
+        "neto": 414.0
+      },
+      {
+        "tramo": 27475.0,
+        "call": 124.0,
+        "put": 170.0,
+        "neto": 294.0
+      },
+      {
+        "tramo": 27500.0,
+        "call": 1446.0,
+        "put": 1126.0,
+        "neto": 2572.0
+      },
+      {
+        "tramo": 27525.0,
+        "call": 115.0,
+        "put": 34.0,
+        "neto": 149.0
+      },
+      {
+        "tramo": 27550.0,
+        "call": 180.0,
+        "put": 63.0,
+        "neto": 243.0
+      },
+      {
+        "tramo": 27575.0,
+        "call": 87.0,
+        "put": 9.0,
+        "neto": 96.0
+      },
+      {
+        "tramo": 27600.0,
+        "call": 772.0,
+        "put": 145.0,
+        "neto": 917.0
+      },
+      {
+        "tramo": 27650.0,
+        "call": 191.0,
+        "put": 21.0,
+        "neto": 212.0
+      },
+      {
+        "tramo": 27700.0,
+        "call": 728.0,
+        "put": 281.0,
+        "neto": 1009.0
+      },
+      {
+        "tramo": 27750.0,
+        "call": 870.0,
+        "put": 184.0,
+        "neto": 1054.0
+      },
+      {
+        "tramo": 27800.0,
+        "call": 561.0,
+        "put": 228.0,
+        "neto": 789.0
+      },
+      {
+        "tramo": 27850.0,
+        "call": 195.0,
+        "put": 10.0,
+        "neto": 205.0
+      },
+      {
+        "tramo": 27900.0,
+        "call": 339.0,
+        "put": 75.0,
+        "neto": 414.0
+      },
+      {
+        "tramo": 27950.0,
+        "call": 169.0,
+        "put": 2.0,
+        "neto": 171.0
+      },
+      {
+        "tramo": 28000.0,
+        "call": 2901.0,
+        "put": 2729.0,
+        "neto": 5630.0
+      },
+      {
+        "tramo": 28050.0,
+        "call": 172.0,
+        "put": 5.0,
+        "neto": 177.0
+      },
+      {
+        "tramo": 28100.0,
+        "call": 601.0,
+        "put": 131.0,
+        "neto": 732.0
+      },
+      {
+        "tramo": 28150.0,
+        "call": 76.0,
+        "put": 3.0,
+        "neto": 79.0
+      }
+    ],
+    "perfil": [
+      {
+        "precio": 26681.6488,
+        "gex_total": -751576011.3461
+      },
+      {
+        "precio": 26688.5025,
+        "gex_total": -749237635.1434
+      },
+      {
+        "precio": 26695.3563,
+        "gex_total": -746830887.1597
+      },
+      {
+        "precio": 26702.21,
+        "gex_total": -744353765.777
+      },
+      {
+        "precio": 26709.0638,
+        "gex_total": -741804385.2273
+      },
+      {
+        "precio": 26715.9175,
+        "gex_total": -739180975.7787
+      },
+      {
+        "precio": 26722.7713,
+        "gex_total": -736481883.2453
+      },
+      {
+        "precio": 26729.625,
+        "gex_total": -733705567.8242
+      },
+      {
+        "precio": 26736.4787,
+        "gex_total": -730850602.2667
+      },
+      {
+        "precio": 26743.3325,
+        "gex_total": -727915669.3947
+      },
+      {
+        "precio": 26750.1862,
+        "gex_total": -724899558.9767
+      },
+      {
+        "precio": 26757.04,
+        "gex_total": -721801163.9806
+      },
+      {
+        "precio": 26763.8937,
+        "gex_total": -718619476.2232
+      },
+      {
+        "precio": 26770.7475,
+        "gex_total": -715353581.4408
+      },
+      {
+        "precio": 26777.6012,
+        "gex_total": -712002653.808
+      },
+      {
+        "precio": 26784.455,
+        "gex_total": -708565949.9328
+      },
+      {
+        "precio": 26791.3088,
+        "gex_total": -705042802.3609
+      },
+      {
+        "precio": 26798.1625,
+        "gex_total": -701432612.624
+      },
+      {
+        "precio": 26805.0163,
+        "gex_total": -697734843.8692
+      },
+      {
+        "precio": 26811.87,
+        "gex_total": -693949013.1072
+      },
+      {
+        "precio": 26818.7238,
+        "gex_total": -690074683.1231
+      },
+      {
+        "precio": 26825.5775,
+        "gex_total": -686111454.0899
+      },
+      {
+        "precio": 26832.4313,
+        "gex_total": -682058954.9313
+      },
+      {
+        "precio": 26839.285,
+        "gex_total": -677916834.4782
+      },
+      {
+        "precio": 26846.1387,
+        "gex_total": -673684752.468
+      },
+      {
+        "precio": 26852.9925,
+        "gex_total": -669362370.4319
+      },
+      {
+        "precio": 26859.8462,
+        "gex_total": -664949342.5228
+      },
+      {
+        "precio": 26866.7,
+        "gex_total": -660445306.3295
+      },
+      {
+        "precio": 26873.5537,
+        "gex_total": -655849873.7309
+      },
+      {
+        "precio": 26880.4075,
+        "gex_total": -651162621.8372
+      },
+      {
+        "precio": 26887.2612,
+        "gex_total": -646383084.0713
+      },
+      {
+        "precio": 26894.115,
+        "gex_total": -641510741.4382
+      },
+      {
+        "precio": 26900.9688,
+        "gex_total": -636545014.0344
+      },
+      {
+        "precio": 26907.8225,
+        "gex_total": -631485252.8454
+      },
+      {
+        "precio": 26914.6763,
+        "gex_total": -626330731.8808
+      },
+      {
+        "precio": 26921.53,
+        "gex_total": -621080640.6964
+      },
+      {
+        "precio": 26928.3838,
+        "gex_total": -615734077.3482
+      },
+      {
+        "precio": 26935.2375,
+        "gex_total": -610290041.8273
+      },
+      {
+        "precio": 26942.0913,
+        "gex_total": -604747430.02
+      },
+      {
+        "precio": 26948.945,
+        "gex_total": -599105028.2364
+      },
+      {
+        "precio": 26955.7988,
+        "gex_total": -593361508.3518
+      },
+      {
+        "precio": 26962.6525,
+        "gex_total": -587515423.6005
+      },
+      {
+        "precio": 26969.5062,
+        "gex_total": -581565205.0628
+      },
+      {
+        "precio": 26976.36,
+        "gex_total": -575509158.882
+      },
+      {
+        "precio": 26983.2137,
+        "gex_total": -569345464.2485
+      },
+      {
+        "precio": 26990.0675,
+        "gex_total": -563072172.1836
+      },
+      {
+        "precio": 26996.9212,
+        "gex_total": -556687205.1554
+      },
+      {
+        "precio": 27003.775,
+        "gex_total": -550188357.557
+      },
+      {
+        "precio": 27010.6287,
+        "gex_total": -543573297.0722
+      },
+      {
+        "precio": 27017.4825,
+        "gex_total": -536839566.9551
+      },
+      {
+        "precio": 27024.3363,
+        "gex_total": -529984589.2438
+      },
+      {
+        "precio": 27031.19,
+        "gex_total": -523005668.9282
+      },
+      {
+        "precio": 27038.0438,
+        "gex_total": -515899999.0858
+      },
+      {
+        "precio": 27044.8975,
+        "gex_total": -508664666.9998
+      },
+      {
+        "precio": 27051.7513,
+        "gex_total": -501296661.2667
+      },
+      {
+        "precio": 27058.605,
+        "gex_total": -493792879.8992
+      },
+      {
+        "precio": 27065.4588,
+        "gex_total": -486150139.4259
+      },
+      {
+        "precio": 27072.3125,
+        "gex_total": -478365184.9831
+      },
+      {
+        "precio": 27079.1662,
+        "gex_total": -470434701.3939
+      },
+      {
+        "precio": 27086.02,
+        "gex_total": -462355325.2203
+      },
+      {
+        "precio": 27092.8737,
+        "gex_total": -454123657.7726
+      },
+      {
+        "precio": 27099.7275,
+        "gex_total": -445736279.0542
+      },
+      {
+        "precio": 27106.5812,
+        "gex_total": -437189762.6146
+      },
+      {
+        "precio": 27113.435,
+        "gex_total": -428480691.2777
+      },
+      {
+        "precio": 27120.2887,
+        "gex_total": -419605673.7087
+      },
+      {
+        "precio": 27127.1425,
+        "gex_total": -410561361.7727
+      },
+      {
+        "precio": 27133.9963,
+        "gex_total": -401344468.6391
+      },
+      {
+        "precio": 27140.85,
+        "gex_total": -391951787.5722
+      },
+      {
+        "precio": 27147.7038,
+        "gex_total": -382380211.3483
+      },
+      {
+        "precio": 27154.5575,
+        "gex_total": -372626752.2301
+      },
+      {
+        "precio": 27161.4113,
+        "gex_total": -362688562.4245
+      },
+      {
+        "precio": 27168.265,
+        "gex_total": -352562954.9419
+      },
+      {
+        "precio": 27175.1188,
+        "gex_total": -342247424.773
+      },
+      {
+        "precio": 27181.9725,
+        "gex_total": -331739670.2872
+      },
+      {
+        "precio": 27188.8262,
+        "gex_total": -321037614.7578
+      },
+      {
+        "precio": 27195.68,
+        "gex_total": -310139427.9074
+      },
+      {
+        "precio": 27202.5337,
+        "gex_total": -299043547.3661
+      },
+      {
+        "precio": 27209.3875,
+        "gex_total": -287748699.9294
+      },
+      {
+        "precio": 27216.2412,
+        "gex_total": -276253922.4958
+      },
+      {
+        "precio": 27223.095,
+        "gex_total": -264558582.5646
+      },
+      {
+        "precio": 27229.9487,
+        "gex_total": -252662398.1676
+      },
+      {
+        "precio": 27236.8025,
+        "gex_total": -240565457.1076
+      },
+      {
+        "precio": 27243.6562,
+        "gex_total": -228268235.374
+      },
+      {
+        "precio": 27250.51,
+        "gex_total": -215771614.6049
+      },
+      {
+        "precio": 27257.3638,
+        "gex_total": -203076898.4651
+      },
+      {
+        "precio": 27264.2175,
+        "gex_total": -190185827.8098
+      },
+      {
+        "precio": 27271.0713,
+        "gex_total": -177100594.5038
+      },
+      {
+        "precio": 27277.925,
+        "gex_total": -163823853.7718
+      },
+      {
+        "precio": 27284.7788,
+        "gex_total": -150358734.9545
+      },
+      {
+        "precio": 27291.6325,
+        "gex_total": -136708850.5544
+      },
+      {
+        "precio": 27298.4863,
+        "gex_total": -122878303.4544
+      },
+      {
+        "precio": 27305.34,
+        "gex_total": -108871692.2068
+      },
+      {
+        "precio": 27312.1937,
+        "gex_total": -94694114.2894
+      },
+      {
+        "precio": 27319.0475,
+        "gex_total": -80351167.2399
+      },
+      {
+        "precio": 27325.9012,
+        "gex_total": -65848947.5872
+      },
+      {
+        "precio": 27332.755,
+        "gex_total": -51194047.507
+      },
+      {
+        "precio": 27339.6087,
+        "gex_total": -36393549.1441
+      },
+      {
+        "precio": 27346.4625,
+        "gex_total": -21455016.5515
+      },
+      {
+        "precio": 27353.3162,
+        "gex_total": -6386485.2137
+      },
+      {
+        "precio": 27360.17,
+        "gex_total": 8803550.8688
+      },
+      {
+        "precio": 27367.0238,
+        "gex_total": 24106154.5388
+      },
+      {
+        "precio": 27373.8775,
+        "gex_total": 39511963.279
+      },
+      {
+        "precio": 27380.7313,
+        "gex_total": 55011209.4228
+      },
+      {
+        "precio": 27387.585,
+        "gex_total": 70593742.739
+      },
+      {
+        "precio": 27394.4388,
+        "gex_total": 86249055.3386
+      },
+      {
+        "precio": 27401.2925,
+        "gex_total": 101966308.8318
+      },
+      {
+        "precio": 27408.1463,
+        "gex_total": 117734363.6501
+      },
+      {
+        "precio": 27415.0,
+        "gex_total": 133541810.4319
+      },
+      {
+        "precio": 27421.8537,
+        "gex_total": 149377003.3553
+      },
+      {
+        "precio": 27428.7075,
+        "gex_total": 165228095.2863
+      },
+      {
+        "precio": 27435.5612,
+        "gex_total": 181083074.5964
+      },
+      {
+        "precio": 27442.415,
+        "gex_total": 196929803.4905
+      },
+      {
+        "precio": 27449.2687,
+        "gex_total": 212756057.672
+      },
+      {
+        "precio": 27456.1225,
+        "gex_total": 228549567.1615
+      },
+      {
+        "precio": 27462.9762,
+        "gex_total": 244298058.0728
+      },
+      {
+        "precio": 27469.83,
+        "gex_total": 259989295.141
+      },
+      {
+        "precio": 27476.6838,
+        "gex_total": 275611124.7893
+      },
+      {
+        "precio": 27483.5375,
+        "gex_total": 291151518.5111
+      },
+      {
+        "precio": 27490.3913,
+        "gex_total": 306598616.3417
+      },
+      {
+        "precio": 27497.245,
+        "gex_total": 321940770.1849
+      },
+      {
+        "precio": 27504.0988,
+        "gex_total": 337166586.7601
+      },
+      {
+        "precio": 27510.9525,
+        "gex_total": 352264969.9308
+      },
+      {
+        "precio": 27517.8063,
+        "gex_total": 367225162.1781
+      },
+      {
+        "precio": 27524.66,
+        "gex_total": 382036784.9793
+      },
+      {
+        "precio": 27531.5137,
+        "gex_total": 396689877.8607
+      },
+      {
+        "precio": 27538.3675,
+        "gex_total": 411174935.8915
+      },
+      {
+        "precio": 27545.2212,
+        "gex_total": 425482945.3963
+      },
+      {
+        "precio": 27552.075,
+        "gex_total": 439605417.6689
+      },
+      {
+        "precio": 27558.9287,
+        "gex_total": 453534420.4773
+      },
+      {
+        "precio": 27565.7825,
+        "gex_total": 467262607.1642
+      },
+      {
+        "precio": 27572.6362,
+        "gex_total": 480783243.1531
+      },
+      {
+        "precio": 27579.49,
+        "gex_total": 494090229.6884
+      },
+      {
+        "precio": 27586.3438,
+        "gex_total": 507178124.6475
+      },
+      {
+        "precio": 27593.1975,
+        "gex_total": 520042160.2795
+      },
+      {
+        "precio": 27600.0513,
+        "gex_total": 532678257.7431
+      },
+      {
+        "precio": 27606.905,
+        "gex_total": 545083038.3299
+      },
+      {
+        "precio": 27613.7588,
+        "gex_total": 557253831.2806
+      },
+      {
+        "precio": 27620.6125,
+        "gex_total": 569188678.1173
+      },
+      {
+        "precio": 27627.4663,
+        "gex_total": 580886333.4387
+      },
+      {
+        "precio": 27634.32,
+        "gex_total": 592346262.1404
+      },
+      {
+        "precio": 27641.1738,
+        "gex_total": 603568633.0471
+      },
+      {
+        "precio": 27648.0275,
+        "gex_total": 614554308.962
+      },
+      {
+        "precio": 27654.8812,
+        "gex_total": 625304833.1612
+      },
+      {
+        "precio": 27661.735,
+        "gex_total": 635822412.3819
+      },
+      {
+        "precio": 27668.5887,
+        "gex_total": 646109896.3757
+      },
+      {
+        "precio": 27675.4425,
+        "gex_total": 656170754.1171
+      },
+      {
+        "precio": 27682.2962,
+        "gex_total": 666009046.7823
+      },
+      {
+        "precio": 27689.15,
+        "gex_total": 675629397.6322
+      },
+      {
+        "precio": 27696.0037,
+        "gex_total": 685036958.9528
+      },
+      {
+        "precio": 27702.8575,
+        "gex_total": 694237376.2308
+      },
+      {
+        "precio": 27709.7113,
+        "gex_total": 703236749.7563
+      },
+      {
+        "precio": 27716.565,
+        "gex_total": 712041593.8661
+      },
+      {
+        "precio": 27723.4188,
+        "gex_total": 720658794.0604
+      },
+      {
+        "precio": 27730.2725,
+        "gex_total": 729095562.2362
+      },
+      {
+        "precio": 27737.1263,
+        "gex_total": 737359390.3047
+      },
+      {
+        "precio": 27743.98,
+        "gex_total": 745458002.4665
+      },
+      {
+        "precio": 27750.8338,
+        "gex_total": 753399306.4358
+      },
+      {
+        "precio": 27757.6875,
+        "gex_total": 761191343.9145
+      },
+      {
+        "precio": 27764.5412,
+        "gex_total": 768842240.626
+      },
+      {
+        "precio": 27771.395,
+        "gex_total": 776360156.2273
+      },
+      {
+        "precio": 27778.2487,
+        "gex_total": 783753234.4221
+      },
+      {
+        "precio": 27785.1025,
+        "gex_total": 791029553.6026
+      },
+      {
+        "precio": 27791.9562,
+        "gex_total": 798197078.3483
+      },
+      {
+        "precio": 27798.81,
+        "gex_total": 805263612.1088
+      },
+      {
+        "precio": 27805.6637,
+        "gex_total": 812236751.3941
+      },
+      {
+        "precio": 27812.5175,
+        "gex_total": 819123841.7912
+      },
+      {
+        "precio": 27819.3713,
+        "gex_total": 825931936.1159
+      },
+      {
+        "precio": 27826.225,
+        "gex_total": 832667754.9978
+      },
+      {
+        "precio": 27833.0788,
+        "gex_total": 839337650.184
+      },
+      {
+        "precio": 27839.9325,
+        "gex_total": 845947570.8287
+      },
+      {
+        "precio": 27846.7863,
+        "gex_total": 852503033.0191
+      },
+      {
+        "precio": 27853.64,
+        "gex_total": 859009092.7649
+      },
+      {
+        "precio": 27860.4938,
+        "gex_total": 865470322.6559
+      },
+      {
+        "precio": 27867.3475,
+        "gex_total": 871890792.3649
+      },
+      {
+        "precio": 27874.2012,
+        "gex_total": 878274053.1464
+      },
+      {
+        "precio": 27881.055,
+        "gex_total": 884623126.4492
+      },
+      {
+        "precio": 27887.9087,
+        "gex_total": 890940496.7309
+      },
+      {
+        "precio": 27894.7625,
+        "gex_total": 897228108.526
+      },
+      {
+        "precio": 27901.6162,
+        "gex_total": 903487367.789
+      },
+      {
+        "precio": 27908.47,
+        "gex_total": 909719147.4916
+      },
+      {
+        "precio": 27915.3237,
+        "gex_total": 915923797.4233
+      },
+      {
+        "precio": 27922.1775,
+        "gex_total": 922101158.1032
+      },
+      {
+        "precio": 27929.0312,
+        "gex_total": 928250578.6771
+      },
+      {
+        "precio": 27935.885,
+        "gex_total": 934370938.6374
+      },
+      {
+        "precio": 27942.7388,
+        "gex_total": 940460673.1673
+      },
+      {
+        "precio": 27949.5925,
+        "gex_total": 946517801.8791
+      },
+      {
+        "precio": 27956.4463,
+        "gex_total": 952539960.6831
+      },
+      {
+        "precio": 27963.3,
+        "gex_total": 958524436.4951
+      },
+      {
+        "precio": 27970.1538,
+        "gex_total": 964468204.4621
+      },
+      {
+        "precio": 27977.0075,
+        "gex_total": 970367967.3629
+      },
+      {
+        "precio": 27983.8613,
+        "gex_total": 976220196.82
+      },
+      {
+        "precio": 27990.715,
+        "gex_total": 982021175.939
+      },
+      {
+        "precio": 27997.5687,
+        "gex_total": 987767042.9819
+      },
+      {
+        "precio": 28004.4225,
+        "gex_total": 993453835.6686
+      },
+      {
+        "precio": 28011.2762,
+        "gex_total": 999077535.6977
+      },
+      {
+        "precio": 28018.13,
+        "gex_total": 1004634113.0746
+      },
+      {
+        "precio": 28024.9837,
+        "gex_total": 1010119569.8403
+      },
+      {
+        "precio": 28031.8375,
+        "gex_total": 1015529982.8025
+      },
+      {
+        "precio": 28038.6912,
+        "gex_total": 1020861544.8797
+      },
+      {
+        "precio": 28045.545,
+        "gex_total": 1026110604.6903
+      },
+      {
+        "precio": 28052.3988,
+        "gex_total": 1031273704.0342
+      },
+      {
+        "precio": 28059.2525,
+        "gex_total": 1036347612.9429
+      },
+      {
+        "precio": 28066.1063,
+        "gex_total": 1041329361.9981
+      },
+      {
+        "precio": 28072.96,
+        "gex_total": 1046216271.6536
+      },
+      {
+        "precio": 28079.8138,
+        "gex_total": 1051005978.3243
+      },
+      {
+        "precio": 28086.6675,
+        "gex_total": 1055696457.0473
+      },
+      {
+        "precio": 28093.5212,
+        "gex_total": 1060286040.553
+      },
+      {
+        "precio": 28100.375,
+        "gex_total": 1064773434.6267
+      },
+      {
+        "precio": 28107.2287,
+        "gex_total": 1069157729.6799
+      },
+      {
+        "precio": 28114.0825,
+        "gex_total": 1073438408.4916
+      },
+      {
+        "precio": 28120.9362,
+        "gex_total": 1077615350.1192
+      },
+      {
+        "precio": 28127.79,
+        "gex_total": 1081688830.0193
+      },
+      {
+        "precio": 28134.6437,
+        "gex_total": 1085659516.4575
+      },
+      {
+        "precio": 28141.4975,
+        "gex_total": 1089528463.3219
+      },
+      {
+        "precio": 28148.3512,
+        "gex_total": 1093297099.4912
+      }
+    ]
+  },
+  "avisos": [
+    "CAMBIO DE CONTRATO: Se acerca el cambio de contrato (roll): jue 10 dic, dentro de 5 días hábiles. Desde ese día el volumen pasa a NQH2027, pero los niveles seguirán en precios de NQZ2026 hasta el vie 18 dic. Base actual NQH2027 − NQZ2026: +300 puntos.",
+    "425 opciones con open interest sin definición en la foto semanal (2.099 contratos): descartadas.",
+    "2066 opciones sin liquidación del 2026-12-02 (0 contratos de open interest): descartadas."
+  ],
+  "contrato": {
+    "codigo": "DEC26",
+    "tradingview": "NQZ2026",
+    "siguiente": "NQH2027",
+    "roll": "2026-12-10",
+    "vencimiento": "2026-12-18",
+    "base": 299.75,
+    "aviso": "Se acerca el cambio de contrato (roll): jue 10 dic, dentro de 5 días hábiles. Desde ese día el volumen pasa a NQH2027, pero los niveles seguirán en precios de NQZ2026 hasta el vie 18 dic. Base actual NQH2027 − NQZ2026: +300 puntos."
+  },
+  "estado_dia": null,
+  "vanna_charm": {
+    "cex_total": -1137.4397,
+    "cex_0dte": -498.1204,
+    "cex_resto": -639.3193,
+    "cex_usd": -623715978.4976,
+    "vex_total": 309.0157,
+    "vex_0dte": 12.6105,
+    "vex_resto": 296.4052,
+    "vex_usd": 169487025.9161,
+    "charm": {
+      "flujo": 1137.4397,
+      "direccion": "compra",
+      "fuerte": false,
+      "umbral": 1700
+    },
+    "vanna": {
+      "flujo_si_baja_iv": 309.0157,
+      "direccion": "compra"
+    },
+    "por_strike": [
+      {
+        "strike": 26680.0,
+        "vex": 0.0391,
+        "cex": -0.4597,
+        "vex_0dte": 0.0017,
+        "cex_0dte": -0.0816
+      },
+      {
+        "strike": 26690.0,
+        "vex": 0.0335,
+        "cex": -0.4545,
+        "vex_0dte": 0.0031,
+        "cex_0dte": -0.1476
+      },
+      {
+        "strike": 26700.0,
+        "vex": 0.5745,
+        "cex": -3.0067,
+        "vex_0dte": 0.0176,
+        "cex_0dte": -0.8235
+      },
+      {
+        "strike": 26700.25,
+        "vex": 0.0708,
+        "cex": -0.0731,
+        "vex_0dte": 0.0,
+        "cex_0dte": 0.0
+      },
+      {
+        "strike": 26710.0,
+        "vex": -0.0043,
+        "cex": -0.0851,
+        "vex_0dte": 0.0035,
+        "cex_0dte": -0.1649
+      },
+      {
+        "strike": 26720.0,
+        "vex": 0.004,
+        "cex": -0.1855,
+        "vex_0dte": 0.004,
+        "cex_0dte": -0.186
+      },
+      {
+        "strike": 26725.0,
+        "vex": 0.1178,
+        "cex": -1.3125,
+        "vex_0dte": 0.0165,
+        "cex_0dte": -0.7681
+      },
+      {
+        "strike": 26730.0,
+        "vex": 0.0673,
+        "cex": -0.7718,
+        "vex_0dte": 0.0027,
+        "cex_0dte": -0.125
+      },
+      {
+        "strike": 26740.0,
+        "vex": 0.0264,
+        "cex": -0.6281,
+        "vex_0dte": 0.01,
+        "cex_0dte": -0.4648
+      },
+      {
+        "strike": 26750.0,
+        "vex": 6.2145,
+        "cex": -17.1146,
+        "vex_0dte": 0.0133,
+        "cex_0dte": -0.6186
+      },
+      {
+        "strike": 26750.25,
+        "vex": 0.0,
+        "cex": 0.0,
+        "vex_0dte": 0.0,
+        "cex_0dte": 0.0
+      },
+      {
+        "strike": 26760.0,
+        "vex": -0.007,
+        "cex": -0.2879,
+        "vex_0dte": 0.0098,
+        "cex_0dte": -0.4564
+      },
+      {
+        "strike": 26770.0,
+        "vex": 0.06,
+        "cex": -0.9159,
+        "vex_0dte": 0.0088,
+        "cex_0dte": -0.4081
+      },
+      {
+        "strike": 26775.0,
+        "vex": 0.0364,
+        "cex": -0.3009,
+        "vex_0dte": 0.0057,
+        "cex_0dte": -0.2626
+      },
+      {
+        "strike": 26780.0,
+        "vex": 0.1055,
+        "cex": -1.4216,
+        "vex_0dte": 0.0105,
+        "cex_0dte": -0.482
+      },
+      {
+        "strike": 26790.0,
+        "vex": 0.0535,
+        "cex": -1.198,
+        "vex_0dte": 0.0185,
+        "cex_0dte": -0.853
+      },
+      {
+        "strike": 26800.0,
+        "vex": 2.6744,
+        "cex": -12.2716,
+        "vex_0dte": 0.0294,
+        "cex_0dte": -1.3485
+      },
+      {
+        "strike": 26800.25,
+        "vex": -0.0064,
+        "cex": 0.007,
+        "vex_0dte": 0.0,
+        "cex_0dte": 0.0
+      },
+      {
+        "strike": 26810.0,
+        "vex": 0.047,
+        "cex": -0.8679,
+        "vex_0dte": 0.0113,
+        "cex_0dte": -0.517
+      },
+      {
+        "strike": 26820.0,
+        "vex": 0.0867,
+        "cex": -1.3688,
+        "vex_0dte": 0.0144,
+        "cex_0dte": -0.6602
+      },
+      {
+        "strike": 26825.0,
+        "vex": 0.1075,
+        "cex": -0.756,
+        "vex_0dte": 0.0047,
+        "cex_0dte": -0.2152
+      },
+      {
+        "strike": 26830.0,
+        "vex": 0.0514,
+        "cex": -1.6925,
+        "vex_0dte": 0.0332,
+        "cex_0dte": -1.514
+      },
+      {
+        "strike": 26840.0,
+        "vex": 0.0769,
+        "cex": -1.5255,
+        "vex_0dte": 0.0216,
+        "cex_0dte": -0.986
+      },
+      {
+        "strike": 26850.0,
+        "vex": 0.8233,
+        "cex": -6.8357,
+        "vex_0dte": 0.0163,
+        "cex_0dte": -0.7411
+      },
+      {
+        "strike": 26850.25,
+        "vex": 0.006,
+        "cex": -0.0062,
+        "vex_0dte": 0.0,
+        "cex_0dte": 0.0
+      },
+      {
+        "strike": 26860.0,
+        "vex": 0.1523,
+        "cex": -2.23,
+        "vex_0dte": 0.0211,
+        "cex_0dte": -0.9554
+      },
+      {
+        "strike": 26870.0,
+        "vex": 0.1593,
+        "cex": -2.1707,
+        "vex_0dte": 0.0177,
+        "cex_0dte": -0.7975
+      },
+      {
+        "strike": 26875.0,
+        "vex": 0.2911,
+        "cex": -3.0995,
+        "vex_0dte": 0.0185,
+        "cex_0dte": -0.8379
+      },
+      {
+        "strike": 26880.0,
+        "vex": 0.0934,
+        "cex": -1.8527,
+        "vex_0dte": 0.0268,
+        "cex_0dte": -1.2087
+      },
+      {
+        "strike": 26890.0,
+        "vex": 0.0124,
+        "cex": -1.2354,
+        "vex_0dte": 0.0315,
+        "cex_0dte": -1.4207
+      },
+      {
+        "strike": 26900.0,
+        "vex": 1.5021,
+        "cex": -9.8793,
+        "vex_0dte": 0.0976,
+        "cex_0dte": -4.3761
+      },
+      {
+        "strike": 26900.25,
+        "vex": 0.0244,
+        "cex": -0.0239,
+        "vex_0dte": 0.0,
+        "cex_0dte": 0.0
+      },
+      {
+        "strike": 26910.0,
+        "vex": 0.0558,
+        "cex": -0.7971,
+        "vex_0dte": 0.0074,
+        "cex_0dte": -0.3321
+      },
+      {
+        "strike": 26920.0,
+        "vex": 0.1275,
+        "cex": -1.5982,
+        "vex_0dte": 0.0107,
+        "cex_0dte": -0.4796
+      },
+      {
+        "strike": 26925.0,
+        "vex": 0.3276,
+        "cex": -5.283,
+        "vex_0dte": 0.067,
+        "cex_0dte": -2.992
+      },
+      {
+        "strike": 26930.0,
+        "vex": -0.009,
+        "cex": -0.6252,
+        "vex_0dte": 0.0203,
+        "cex_0dte": -0.9062
+      },
+      {
+        "strike": 26940.0,
+        "vex": 0.0455,
+        "cex": -0.6515,
+        "vex_0dte": 0.0063,
+        "cex_0dte": -0.2779
+      },
+      {
+        "strike": 26950.0,
+        "vex": 0.578,
+        "cex": -4.5234,
+        "vex_0dte": 0.0168,
+        "cex_0dte": -0.7425
+      },
+      {
+        "strike": 26950.25,
+        "vex": 0.0,
+        "cex": 0.0003,
+        "vex_0dte": 0.0,
+        "cex_0dte": 0.0
+      },
+      {
+        "strike": 26960.0,
+        "vex": 0.1021,
+        "cex": -1.0949,
+        "vex_0dte": 0.0036,
+        "cex_0dte": -0.1607
+      },
+      {
+        "strike": 26970.0,
+        "vex": 0.0213,
+        "cex": -1.2776,
+        "vex_0dte": 0.0311,
+        "cex_0dte": -1.3718
+      },
+      {
+        "strike": 26975.0,
+        "vex": 0.0966,
+        "cex": -1.1482,
+        "vex_0dte": 0.0162,
+        "cex_0dte": -0.7124
+      },
+      {
+        "strike": 26980.0,
+        "vex": -0.0311,
+        "cex": 0.0071,
+        "vex_0dte": 0.0084,
+        "cex_0dte": -0.3675
+      },
+      {
+        "strike": 26990.0,
+        "vex": 0.0179,
+        "cex": -0.7825,
+        "vex_0dte": 0.0179,
+        "cex_0dte": -0.7844
+      },
+      {
+        "strike": 27000.0,
+        "vex": 3.9388,
+        "cex": -33.1859,
+        "vex_0dte": 0.5483,
+        "cex_0dte": -23.9846
+      },
+      {
+        "strike": 27000.25,
+        "vex": 0.0099,
+        "cex": -0.0089,
+        "vex_0dte": 0.0,
+        "cex_0dte": 0.0
+      },
+      {
+        "strike": 27010.0,
+        "vex": 0.1137,
+        "cex": -1.9346,
+        "vex_0dte": 0.0254,
+        "cex_0dte": -1.1064
+      },
+      {
+        "strike": 27020.0,
+        "vex": 0.2716,
+        "cex": -1.8036,
+        "vex_0dte": -0.0216,
+        "cex_0dte": 0.943
+      },
+      {
+        "strike": 27025.0,
+        "vex": 0.2577,
+        "cex": -2.7775,
+        "vex_0dte": 0.0279,
+        "cex_0dte": -1.2125
+      },
+      {
+        "strike": 27030.0,
+        "vex": 0.1615,
+        "cex": -5.0148,
+        "vex_0dte": 0.103,
+        "cex_0dte": -4.4692
+      },
+      {
+        "strike": 27040.0,
+        "vex": 0.2228,
+        "cex": -3.7237,
+        "vex_0dte": 0.0485,
+        "cex_0dte": -2.0994
+      },
+      {
+        "strike": 27050.0,
+        "vex": -0.0257,
+        "cex": -3.9978,
+        "vex_0dte": 0.1025,
+        "cex_0dte": -4.4223
+      },
+      {
+        "strike": 27050.25,
+        "vex": 0.0,
+        "cex": 0.0,
+        "vex_0dte": 0.0,
+        "cex_0dte": 0.0
+      },
+      {
+        "strike": 27060.0,
+        "vex": 0.0271,
+        "cex": -1.166,
+        "vex_0dte": 0.0271,
+        "cex_0dte": -1.1664
+      },
+      {
+        "strike": 27070.0,
+        "vex": 0.0427,
+        "cex": -1.8296,
+        "vex_0dte": 0.0427,
+        "cex_0dte": -1.8312
+      },
+      {
+        "strike": 27075.0,
+        "vex": 0.1675,
+        "cex": -3.5385,
+        "vex_0dte": 0.0582,
+        "cex_0dte": -2.4947
+      },
+      {
+        "strike": 27080.0,
+        "vex": 0.0823,
+        "cex": -2.2635,
+        "vex_0dte": 0.0448,
+        "cex_0dte": -1.9178
+      },
+      {
+        "strike": 27090.0,
+        "vex": 0.0659,
+        "cex": -3.7474,
+        "vex_0dte": 0.0937,
+        "cex_0dte": -4.0046
+      },
+      {
+        "strike": 27100.0,
+        "vex": 1.4811,
+        "cex": -44.1646,
+        "vex_0dte": 0.7828,
+        "cex_0dte": -33.3313
+      },
+      {
+        "strike": 27100.25,
+        "vex": -0.0075,
+        "cex": 0.0082,
+        "vex_0dte": 0.0,
+        "cex_0dte": 0.0
+      },
+      {
+        "strike": 27110.0,
+        "vex": 0.1921,
+        "cex": -5.1496,
+        "vex_0dte": 0.1019,
+        "cex_0dte": -4.3219
+      },
+      {
+        "strike": 27120.0,
+        "vex": 0.1412,
+        "cex": -5.3875,
+        "vex_0dte": 0.1234,
+        "cex_0dte": -5.2255
+      },
+      {
+        "strike": 27125.0,
+        "vex": 0.1072,
+        "cex": 0.4358,
+        "vex_0dte": -0.0359,
+        "cex_0dte": 1.5199
+      },
+      {
+        "strike": 27130.0,
+        "vex": 0.0723,
+        "cex": -2.4714,
+        "vex_0dte": 0.0548,
+        "cex_0dte": -2.3126
+      },
+      {
+        "strike": 27140.0,
+        "vex": 0.0471,
+        "cex": -1.9861,
+        "vex_0dte": 0.0471,
+        "cex_0dte": -1.987
+      },
+      {
+        "strike": 27150.0,
+        "vex": 0.4686,
+        "cex": -2.2893,
+        "vex_0dte": -0.0485,
+        "cex_0dte": 2.0436
+      },
+      {
+        "strike": 27150.25,
+        "vex": 0.0,
+        "cex": 0.0002,
+        "vex_0dte": 0.0,
+        "cex_0dte": 0.0
+      },
+      {
+        "strike": 27160.0,
+        "vex": 0.01,
+        "cex": -0.4146,
+        "vex_0dte": 0.01,
+        "cex_0dte": -0.4163
+      },
+      {
+        "strike": 27170.0,
+        "vex": 0.1864,
+        "cex": -5.6842,
+        "vex_0dte": 0.1222,
+        "cex_0dte": -5.1036
+      },
+      {
+        "strike": 27175.0,
+        "vex": 0.1495,
+        "cex": -8.7641,
+        "vex_0dte": 0.2261,
+        "cex_0dte": -9.438
+      },
+      {
+        "strike": 27180.0,
+        "vex": 0.0622,
+        "cex": -2.5918,
+        "vex_0dte": 0.0622,
+        "cex_0dte": -2.5935
+      },
+      {
+        "strike": 27190.0,
+        "vex": 0.2098,
+        "cex": -6.0031,
+        "vex_0dte": 0.1262,
+        "cex_0dte": -5.2521
+      },
+      {
+        "strike": 27200.0,
+        "vex": 0.3134,
+        "cex": -38.7921,
+        "vex_0dte": 0.9572,
+        "cex_0dte": -39.7165
+      },
+      {
+        "strike": 27200.25,
+        "vex": 0.0348,
+        "cex": -0.0327,
+        "vex_0dte": 0.0,
+        "cex_0dte": 0.0
+      },
+      {
+        "strike": 27210.0,
+        "vex": 0.0785,
+        "cex": -4.175,
+        "vex_0dte": 0.107,
+        "cex_0dte": -4.432
+      },
+      {
+        "strike": 27220.0,
+        "vex": 0.1423,
+        "cex": -5.4385,
+        "vex_0dte": 0.1286,
+        "cex_0dte": -5.3161
+      },
+      {
+        "strike": 27225.0,
+        "vex": 0.1152,
+        "cex": -5.1832,
+        "vex_0dte": 0.1287,
+        "cex_0dte": -5.3058
+      },
+      {
+        "strike": 27230.0,
+        "vex": 0.0051,
+        "cex": 0.6487,
+        "vex_0dte": -0.0214,
+        "cex_0dte": 0.8833
+      },
+      {
+        "strike": 27240.0,
+        "vex": 0.0233,
+        "cex": -0.5462,
+        "vex_0dte": 0.0106,
+        "cex_0dte": -0.4347
+      },
+      {
+        "strike": 27250.0,
+        "vex": 0.4429,
+        "cex": -7.1937,
+        "vex_0dte": 0.1778,
+        "cex_0dte": -7.2989
+      },
+      {
+        "strike": 27250.25,
+        "vex": 0.0,
+        "cex": 0.0,
+        "vex_0dte": 0.0,
+        "cex_0dte": 0.0
+      },
+      {
+        "strike": 27260.0,
+        "vex": -0.2153,
+        "cex": -0.392,
+        "vex_0dte": 0.0719,
+        "cex_0dte": -2.9428
+      },
+      {
+        "strike": 27270.0,
+        "vex": 0.059,
+        "cex": -0.8402,
+        "vex_0dte": 0.01,
+        "cex_0dte": -0.4085
+      },
+      {
+        "strike": 27275.0,
+        "vex": -0.002,
+        "cex": -2.855,
+        "vex_0dte": 0.0888,
+        "cex_0dte": -3.6197
+      },
+      {
+        "strike": 27280.0,
+        "vex": -0.0017,
+        "cex": -0.9114,
+        "vex_0dte": 0.029,
+        "cex_0dte": -1.1837
+      },
+      {
+        "strike": 27290.0,
+        "vex": 0.0173,
+        "cex": -2.226,
+        "vex_0dte": 0.0652,
+        "cex_0dte": -2.6483
+      },
+      {
+        "strike": 27300.0,
+        "vex": 0.9445,
+        "cex": -21.165,
+        "vex_0dte": 0.4252,
+        "cex_0dte": -17.2436
+      },
+      {
+        "strike": 27300.25,
+        "vex": -0.0024,
+        "cex": 0.0031,
+        "vex_0dte": 0.0,
+        "cex_0dte": 0.0
+      },
+      {
+        "strike": 27310.0,
+        "vex": 0.5884,
+        "cex": -22.8955,
+        "vex_0dte": 0.5597,
+        "cex_0dte": -22.6467
+      },
+      {
+        "strike": 27320.0,
+        "vex": -0.1038,
+        "cex": 3.3724,
+        "vex_0dte": -0.0777,
+        "cex_0dte": 3.1437
+      },
+      {
+        "strike": 27325.0,
+        "vex": 0.0523,
+        "cex": -2.6217,
+        "vex_0dte": 0.0673,
+        "cex_0dte": -2.7091
+      },
+      {
+        "strike": 27330.0,
+        "vex": 0.0268,
+        "cex": -0.2291,
+        "vex_0dte": 0.0,
+        "cex_0dte": 0.0022
+      },
+      {
+        "strike": 27340.0,
+        "vex": 0.0051,
+        "cex": -0.8558,
+        "vex_0dte": 0.0259,
+        "cex_0dte": -1.0379
+      },
+      {
+        "strike": 27350.0,
+        "vex": 0.0086,
+        "cex": -2.1103,
+        "vex_0dte": 0.0516,
+        "cex_0dte": -2.0648
+      },
+      {
+        "strike": 27350.25,
+        "vex": -0.0005,
+        "cex": 0.0006,
+        "vex_0dte": 0.0,
+        "cex_0dte": 0.0
+      },
+      {
+        "strike": 27360.0,
+        "vex": 0.0217,
+        "cex": -1.2682,
+        "vex_0dte": 0.0346,
+        "cex_0dte": -1.382
+      },
+      {
+        "strike": 27370.0,
+        "vex": -0.0392,
+        "cex": 0.8544,
+        "vex_0dte": -0.0164,
+        "cex_0dte": 0.6556
+      },
+      {
+        "strike": 27375.0,
+        "vex": -0.0133,
+        "cex": 0.2292,
+        "vex_0dte": -0.0037,
+        "cex_0dte": 0.148
+      },
+      {
+        "strike": 27380.0,
+        "vex": 0.0217,
+        "cex": -0.487,
+        "vex_0dte": 0.0097,
+        "cex_0dte": -0.3843
+      },
+      {
+        "strike": 27390.0,
+        "vex": -0.0084,
+        "cex": 0.3635,
+        "vex_0dte": -0.0093,
+        "cex_0dte": 0.3698
+      },
+      {
+        "strike": 27400.0,
+        "vex": 0.0391,
+        "cex": -1.9342,
+        "vex_0dte": 0.0512,
+        "cex_0dte": -2.0091
+      },
+      {
+        "strike": 27400.25,
+        "vex": -0.0002,
+        "cex": 0.0004,
+        "vex_0dte": 0.0,
+        "cex_0dte": 0.0
+      },
+      {
+        "strike": 27410.0,
+        "vex": 0.0049,
+        "cex": -0.1946,
+        "vex_0dte": 0.0051,
+        "cex_0dte": -0.1975
+      },
+      {
+        "strike": 27420.0,
+        "vex": 0.0102,
+        "cex": -0.2892,
+        "vex_0dte": 0.0067,
+        "cex_0dte": -0.2604
+      },
+      {
+        "strike": 27425.0,
+        "vex": 0.0143,
+        "cex": -0.2744,
+        "vex_0dte": 0.0052,
+        "cex_0dte": -0.2046
+      },
+      {
+        "strike": 27430.0,
+        "vex": 0.0078,
+        "cex": -0.1587,
+        "vex_0dte": 0.0031,
+        "cex_0dte": -0.1194
+      },
+      {
+        "strike": 27440.0,
+        "vex": -0.0035,
+        "cex": -0.1204,
+        "vex_0dte": 0.0051,
+        "cex_0dte": -0.1954
+      },
+      {
+        "strike": 27450.0,
+        "vex": 0.0749,
+        "cex": -2.2716,
+        "vex_0dte": 0.0562,
+        "cex_0dte": -2.1789
+      },
+      {
+        "strike": 27450.25,
+        "vex": 0.0009,
+        "cex": -0.0003,
+        "vex_0dte": 0.0,
+        "cex_0dte": 0.0
+      },
+      {
+        "strike": 27460.0,
+        "vex": -0.0097,
+        "cex": 0.763,
+        "vex_0dte": -0.0224,
+        "cex_0dte": 0.8689
+      },
+      {
+        "strike": 27470.0,
+        "vex": -0.0126,
+        "cex": 1.4169,
+        "vex_0dte": -0.0434,
+        "cex_0dte": 1.6751
+      },
+      {
+        "strike": 27475.0,
+        "vex": -0.2552,
+        "cex": 2.1047,
+        "vex_0dte": 0.0059,
+        "cex_0dte": -0.225
+      },
+      {
+        "strike": 27480.0,
+        "vex": 0.0349,
+        "cex": -1.4299,
+        "vex_0dte": 0.0379,
+        "cex_0dte": -1.4566
+      },
+      {
+        "strike": 27490.0,
+        "vex": 0.2213,
+        "cex": -7.0164,
+        "vex_0dte": 0.1726,
+        "cex_0dte": -6.6104
+      },
+      {
+        "strike": 27500.0,
+        "vex": 1.2139,
+        "cex": -16.7076,
+        "vex_0dte": 0.2801,
+        "cex_0dte": -10.6818
+      },
+      {
+        "strike": 27500.25,
+        "vex": -0.0034,
+        "cex": 0.0034,
+        "vex_0dte": 0.0,
+        "cex_0dte": 0.0
+      },
+      {
+        "strike": 27510.0,
+        "vex": 0.0436,
+        "cex": -2.9631,
+        "vex_0dte": 0.0874,
+        "cex_0dte": -3.3289
+      },
+      {
+        "strike": 27520.0,
+        "vex": 0.0239,
+        "cex": -0.4748,
+        "vex_0dte": 0.0094,
+        "cex_0dte": -0.3556
+      },
+      {
+        "strike": 27525.0,
+        "vex": 0.1972,
+        "cex": -2.5609,
+        "vex_0dte": 0.039,
+        "cex_0dte": -1.4773
+      },
+      {
+        "strike": 27530.0,
+        "vex": 0.2171,
+        "cex": -7.4444,
+        "vex_0dte": 0.1909,
+        "cex_0dte": -7.2276
+      },
+      {
+        "strike": 27540.0,
+        "vex": 0.126,
+        "cex": -2.9128,
+        "vex_0dte": 0.0635,
+        "cex_0dte": -2.3974
+      },
+      {
+        "strike": 27550.0,
+        "vex": 0.7233,
+        "cex": -19.2455,
+        "vex_0dte": 0.4862,
+        "cex_0dte": -18.302
+      },
+      {
+        "strike": 27550.25,
+        "vex": 0.0,
+        "cex": 0.0,
+        "vex_0dte": 0.0,
+        "cex_0dte": 0.0
+      },
+      {
+        "strike": 27560.0,
+        "vex": 0.1077,
+        "cex": -4.2333,
+        "vex_0dte": 0.1142,
+        "cex_0dte": -4.2884
+      },
+      {
+        "strike": 27575.0,
+        "vex": 0.6831,
+        "cex": -17.939,
+        "vex_0dte": 0.4379,
+        "cex_0dte": -16.3735
+      },
+      {
+        "strike": 27600.0,
+        "vex": 3.8012,
+        "cex": -73.9319,
+        "vex_0dte": 1.8145,
+        "cex_0dte": -67.4138
+      },
+      {
+        "strike": 27600.25,
+        "vex": 0.0054,
+        "cex": -0.0051,
+        "vex_0dte": 0.0,
+        "cex_0dte": 0.0
+      },
+      {
+        "strike": 27650.0,
+        "vex": 1.4009,
+        "cex": -20.9118,
+        "vex_0dte": 0.4041,
+        "cex_0dte": -14.8215
+      },
+      {
+        "strike": 27650.25,
+        "vex": 0.0,
+        "cex": 0.0,
+        "vex_0dte": 0.0,
+        "cex_0dte": 0.0
+      },
+      {
+        "strike": 27700.0,
+        "vex": 3.3044,
+        "cex": -60.4742,
+        "vex_0dte": 1.4455,
+        "cex_0dte": -52.3026
+      },
+      {
+        "strike": 27700.25,
+        "vex": 0.0797,
+        "cex": -0.0724,
+        "vex_0dte": 0.0,
+        "cex_0dte": 0.0
+      },
+      {
+        "strike": 27750.0,
+        "vex": 4.5334,
+        "cex": -25.7919,
+        "vex_0dte": 0.3548,
+        "cex_0dte": -12.6449
+      },
+      {
+        "strike": 27750.25,
+        "vex": 0.0,
+        "cex": 0.0,
+        "vex_0dte": 0.0,
+        "cex_0dte": 0.0
+      },
+      {
+        "strike": 27800.0,
+        "vex": 2.2103,
+        "cex": -21.556,
+        "vex_0dte": 0.2835,
+        "cex_0dte": -9.9606
+      },
+      {
+        "strike": 27800.25,
+        "vex": 0.4077,
+        "cex": -0.422,
+        "vex_0dte": 0.0,
+        "cex_0dte": 0.0
+      },
+      {
+        "strike": 27850.0,
+        "vex": 1.7716,
+        "cex": -9.0937,
+        "vex_0dte": 0.0431,
+        "cex_0dte": -1.4892
+      },
+      {
+        "strike": 27850.25,
+        "vex": 0.0,
+        "cex": 0.0,
+        "vex_0dte": 0.0,
+        "cex_0dte": 0.0
+      },
+      {
+        "strike": 27900.0,
+        "vex": 1.9006,
+        "cex": -7.0883,
+        "vex_0dte": 0.0566,
+        "cex_0dte": -1.9148
+      },
+      {
+        "strike": 27900.25,
+        "vex": 0.0151,
+        "cex": -0.0137,
+        "vex_0dte": 0.0,
+        "cex_0dte": 0.0
+      },
+      {
+        "strike": 27950.0,
+        "vex": 1.4388,
+        "cex": -5.5195,
+        "vex_0dte": 0.0109,
+        "cex_0dte": -0.3626
+      },
+      {
+        "strike": 27950.25,
+        "vex": 0.0082,
+        "cex": -0.0071,
+        "vex_0dte": 0.0,
+        "cex_0dte": 0.0
+      },
+      {
+        "strike": 28000.0,
+        "vex": 2.9003,
+        "cex": -51.3499,
+        "vex_0dte": 0.0055,
+        "cex_0dte": -0.1809
+      },
+      {
+        "strike": 28000.25,
+        "vex": 0.194,
+        "cex": -0.2014,
+        "vex_0dte": 0.0,
+        "cex_0dte": 0.0
+      },
+      {
+        "strike": 28050.0,
+        "vex": 1.1673,
+        "cex": -3.4627,
+        "vex_0dte": 0.0025,
+        "cex_0dte": -0.0817
+      },
+      {
+        "strike": 28050.25,
+        "vex": 0.0,
+        "cex": 0.0,
+        "vex_0dte": 0.0,
+        "cex_0dte": 0.0
+      },
+      {
+        "strike": 28100.0,
+        "vex": 3.3416,
+        "cex": -6.1888,
+        "vex_0dte": 0.0014,
+        "cex_0dte": -0.0473
+      },
+      {
+        "strike": 28100.25,
+        "vex": 0.0,
+        "cex": 0.0008,
+        "vex_0dte": 0.0,
+        "cex_0dte": 0.0
+      },
+      {
+        "strike": 28150.0,
+        "vex": 0.2823,
+        "cex": -1.5537,
+        "vex_0dte": 0.0002,
+        "cex_0dte": -0.0054
+      }
+    ]
+  },
+  "gamma_vivo": "gv=1;27415;27415;0.25;0.00107474;0.00504299;0.0135023;0.0406935;0;0;20;-99510,,,,,,,,,,,18,5898;-91785,,,,,,,,,,,1,4478;-89577,,,,,,,,,,,4,4185;-87738,,,,,,,,,,,20,3983;-85531,,,,,,,,,,,39,3740;-83691,,,,,,,,,,,111,3573;-81852,,,,,,,,,,,1,3407;-81484,,,,,,,,,,,51,3366;-79645,,,,,,,,,,,181,3198;-77805,,,,,,,,,,,196,3066;-75598,,,,,,,,,,,24,2895;-73759,,,,,,,,,,,47,2779;-71551,,,,,,,,,,,86,2627;-69712,,,,,,,,,,,120,2522;-67505,,,,,,,,,,,279,2385;-65665,,,,,,,,,,,87,2291;-63826,,,,,,,,,,,158,2273;-61619,,,,,,,,,,,1133,2148;-60147,,,,,,,,,,,70,2071;-59780,,,,,,,,,,,153,2062;-57572,,,,,,,,,,,170,1997;-56101,,,,,,,,,,,31,1960;-55733,,,,,,,,,,,210,1951;-54261,,,,,,,,,,,2,1906;-53526,,,,,,,,,,,670,1869;-52422,,,,,,,,,,,12,1854;-51686,,,,,,,,,,,274,1832;-49479,,,,,,,,,,,177,1757;-48375,,,,,,,,,,,1,1737;-47640,,,,,,,,,,,52,1703;-46536,,,,,,,,,,,20,1675;-45800,,,,,,,,,,,189,1654;-44697,,,,,,,,,,,60,1626;-43593,,,,,,,,,,,176,1583;-42489,,,,,,,,,,,57,1679;-41754,,,,,,,,,,,93,1542;-40650,,,,,,,,,,,18,1628;-40282,,,,,,,,,,,99,1493;-39546,,27,617,,7,945,,26,1153,,163,1482;-38811,,,,,,,,,,,151,1462;-38443,,,,,,,,,,,5,1449;-37707,,,,,31,895,,5,1209,,498,1426;-36603,,,,,,,,,,,34,1395;-35500,,,,,26,833,,27,1142,,139,1336;-34764,,,,,,,,,,,114,1352;-34396,,,,,,,,,,,7,1329;-33660,,,,,164,785,,22,1057,,891,1319;-32557,,,,,,,,,,,128,1291;-31821,,28,478,,177,765,,16,1036,,174,1248;-31453,,,,,,,,,,,15,1245;-30717,,,,,,,,,,,70,1240;-30350,,,,,,,,,,,15,1215;-29614,,44,441,,167,740,,24,976,3,597,1177;-28510,,,,,,,,,,2,47,1170;-27774,,15,411,,129,702,,48,896,61,485,1153;-27407,,,,,,,,,,,1,1133;-26671,,,,,,,,,,51,339,1121;-25567,,33,376,,288,651,,20,808,6,974,1080;-24831,,,,,,,,,,,101,1069;-24464,,,,,,,,,,,8,1047;-23728,,29,347,,231,602,,167,791,25,694,1022;-23360,,,,,,,,,,,28,1031;-22992,,,,,,,,,,,17,1020;-22624,,16,329,,54,577,,10,749,178,289,1003;-22256,,,,,,,,,,,2,985;-21888,,,,,,,,,,,7,1017;-21521,,15,314,,517,551,,78,759,165,856,959;-21153,,,,,15,546,,,,,31,861;-20785,,7,301,,85,533,,8,751,,148,943;-20417,,,,,8,525,,,,,16,890;-20049,,,,,18,518,,,,,21,884;-19681,,12,286,,119,513,,26,644,3,649,913;-19313,,8,279,,16,502,,3,717,,30,908;-18946,,3,273,,33,490,,35,702,,20,888;-18578,,7,269,,69,484,,16,648,,296,880;-18210,,13,263,,43,473,,24,679,,18,849;-17842,,31,257,,299,467,,124,652,10,1748,867;-17474,,4,251,,16,458,,2,616,,2,788;-17106,,21,246,,13,447,,15,648,,143,831;-16738,,10,252,,77,437,,40,599,,317,853;-16370,,9,246,,63,433,,19,606,,154,828;-16003,,7,240,,65,423,,54,627,,48,790;-15635,,19,236,,248,412,,104,563,4,1222,802;-15267,,2,236,,35,404,,34,593,4,49,775;-14899,,6,231,,39,396,,21,497,,45,765;-14531,,16,225,,25,386,,49,524,,189,758;-14163,,7,223,,40,377,,21,458,,46,710;-13795,,56,219,1,1692,368,,83,541,35,1058,747;-13427,,8,213,,49,360,,6,522,,58,713;-13060,,22,208,,12,354,,48,488,,25,657;-12692,,1,202,,91,344,1,36,531,2,344,707;-12324,,9,196,,433,335,2,58,483,,138,682;-11956,,13,193,,90,325,3,134,458,,150,655;-11588,,19,188,1,1147,319,,82,448,10,874,682;-11220,,8,182,,40,310,,76,479,,166,681;-10852,1,2,175,2,550,300,1,51,443,2,135,645;-10484,,20,170,7,200,293,,45,447,3,375,614;-10117,4,13,166,4,206,287,,114,387,7,243,616;-9749,4,95,161,9,484,278,3,241,375,191,1589,640;-9381,2,31,155,9,80,270,5,111,381,4,170,583;-9013,4,11,149,8,359,263,,102,441,9,198,562;-8645,,39,146,8,179,254,,33,377,17,352,612;-8277,,44,140,19,106,247,1,108,367,60,157,567;-7909,,45,134,37,126,240,2,83,346,41,249,562;-7541,2,86,129,39,338,233,3,177,325,326,659,582;-7174,,61,125,30,161,228,4,60,312,24,440,539;-6806,,25,119,16,169,224,2,81,348,56,859,566;-6438,1,443,115,36,107,219,6,208,289,17,216,549;-6070,11,10,109,13,111,214,4,106,312,259,290,552;-5860,,14,106,6,23,212,1,30,340,17,55,545;-5820,,,,,1,210;-5796,,,,,,,,,,,4,555;-5780,,,,,2,211;-5760,,2,105,6,4,211,,11,295;-5740,,,,,2,209;-5700,,6,104,,7,210;-5660,3,138,104,52,325,208,4,140,324,245,1856,556;-5620,,,,,6,208;-5598,,,,,,,,,,,6,549;-5580,,,,,1,209;-5560,,2,102,6,6,207,,5,287;-5500,,,,,4,208;-5460,,19,101,12,46,208,,50,326,24,68,528;-5420,,,,,3,207;-5380,,2,101,,5,205;-5360,,1,100,,17,207,,6,300;-5340,,,,,2,205;-5300,,1,100,,2,205;-5260,2,173,99,24,40,206,1,54,315,85,151,525;-5220,,,,,3,205;-5202,,,,,,,,,,,43,544;-5180,,2,98,,4,205;-5160,,,,,,,,13,330;-5100,,1,98;-5060,,20,97,15,68,204,5,49,325,5,27,477;-5020,,,,,6,202;-4980,,,,,5,202;-4960,1,3,96,2,11,202,,15,324;-4940,,3,96,,5,203;-4900,,3,96,,11,202;-4860,1,13,95,26,211,202,34,65,349,91,318,484;-4820,,,,,6,201;-4806,,,,,,,,,,8,59,537;-4780,,,,,1,202;-4760,1,2,94,,4,200,,13,310;-4740,,3,95,,1,201;-4700,,,,,3,201;-4660,5,5,94,15,100,199,22,33,328,52,318,520;-4620,,,,,5,200;-4580,,,,,2,200;-4560,,,,9,17,200,,11,294;-4540,,,,,2,198;-4500,,2,92,,2,199;-4460,3,44,92,46,75,197,7,47,285,238,219,518;-4420,,1,92,,1,197;-4411,,,,,,,,,,1,5,511;-4380,,4,92,,2,198;-4360,2,,92,,5,198,,5,316;-4340,,2,91,,5,198;-4300,,4,91,,6,197;-4260,63,6,91,12,22,197,12,34,306,7,36,465;-4220,,6,91,,2,195;-4180,,2,90,,1,196;-4160,3,4,90,3,13,196,,6,273;-4140,,,,,3,194;-4100,,9,90,,3,195;-4060,1,49,89,35,111,194,16,20,324,37,152,520;-4020,,11,89,,1,193;-4015,,,,,,,,,,,2,497;-3980,1,2,89,,4,194;-3960,42,12,89,3,9,192,,3,274;-3940,,4,89,1,5,193;-3900,,3,88,,4,192;-3860,3,10,88,19,25,191,4,9,293,1,24,428;-3820,,6,88,,1,193;-3817,,,,,,,,,,3,2,520;-3780,,5,88,1,10,192;-3760,21,12,88,11,20,192,1,2,249;-3740,,3,88,,2,190;-3700,,3,87;-3660,99,121,87,71,190,190,9,65,272,668,1168,491;-3620,,1,87,,3,190;-3619,,,,,,,,,,,37,520;-3580,,6,87,,36,190;-3560,2,3,86,3,10,189,,11,275;-3540,,,,,6,188;-3500,,5,86,,5,189;-3460,7,26,86,24,19,189,3,8,300,4,44,447;-3420,1,8,86,,9,188;-3380,,,,,3,187;-3360,8,7,86,3,27,188,,3,296;-3340,,46,85,,5,188;-3300,1,2,85,,1,187;-3260,3,81,85,71,38,186,16,96,290,48,462,487;-3224,,,,,,,,,,102,2,484;-3220,1,5,85;-3180,1,6,85,1,21,185;-3160,6,8,85,7,16,184,,13,267;-3140,1,15,85,1,20,184;-3100,,4,84,2,11,184;-3060,16,18,84,9,11,185,6,36,265,11,27,430;-3020,1,22,84,,8,184;-2980,1,15,84;-2960,13,17,84,3,25,184,,4,248;-2940,1,8,83,1,6,183;-2900,,11,83,1,5,182;-2860,13,67,83,51,64,181,18,28,289,127,179,464;-2828,,,,,,,,,,9,19,507;-2820,,10,83,6,5,182;-2780,,10,83,3,3,182;-2760,3,42,83,9,10,180,,10,250;-2740,1,7,83,,8,181;-2700,2,22,83,2,4,181;-2660,6,30,83,29,140,181,,48,282,35,775,502;-2620,,16,82,7,5,179;-2580,,13,82,,6,180;-2560,3,11,82,7,5,178,1,6,250;-2540,,14,82,,11,179;-2500,,22,82,1,5,179;-2460,8,40,82,32,103,177,12,77,255,91,310,477;-2432,,,,,,,,,,2,1,500;-2420,,11,82,3,7,177;-2380,,13,81,,8,176;-2360,6,10,81,7,10,176,1,9,263;-2340,,27,81,1,3,177;-2300,,16,81,,6,176;-2260,4,15,81,43,103,176,3,28,318,7,13,416;-2235,,,,,,,,,,,1,497;-2220,,13,81,1,15,175;-2180,4,14,80,2,17,176;-2160,1,11,80,6,27,175,1,9,247;-2140,4,18,80,1,8,175;-2100,2,17,80,3,1,175;-2060,20,63,80,29,58,174,14,74,268,131,226,444;-2037,,,,,,,,,,,4,474;-2020,1,4,80,2,7,174;-1980,2,6,79,3,15,172;-1960,3,27,79,5,28,173,,4,256;-1940,,7,79,5,2,173;-1900,3,5,79,3,7,172;-1860,22,27,79,18,54,171,6,15,273,21,45,437;-1839,,,,,,,,,,2,2,490;-1820,2,3,79,4,14,171;-1780,1,9,78,5,4,170;-1760,7,11,78,309,312,171,2,8,257;-1740,,2,78,12,8,171;-1700,1,5,78,12,12,171;-1660,97,212,78,191,277,170,103,62,267,1504,2138,480;-1641,,,,,,,,,,5,7,474;-1620,2,7,77,5,14,169;-1580,5,1,77,2,32,170;-1560,5,10,77,13,25,168,2,16,243;-1540,1,19,77,2,8,169;-1500,1,9,77,3,21,168;-1460,9,25,77,32,30,169,16,8,265,66,55,455;-1420,1,5,77,2,2,168;-1380,1,7,76,10,10,167;-1360,4,12,76,8,20,168,4,3,262;-1340,3,9,76,4,8,167;-1300,1,13,76,6,3,166;-1260,20,116,76,60,181,167,5,49,223,334,138,448;-1245,,,,,,,,,,6,4,476;-1220,,12,75,3,13,166;-1180,2,16,75,4,6,165;-1160,12,8,75,4,15,165,2,9,233;-1140,3,9,75,5,7,164;-1100,1,6,75,6,6,165;-1060,35,30,75,34,87,164,20,33,257,31,30,430;-1048,,,,,,,,,,1,1,476;-1020,5,6,74,11,11,163;-980,1,13,74,4,12,163;-960,6,28,74,20,11,163,6,5,248;-940,4,10,74,11,11,164;-900,4,16,74,11,22,163;-860,35,125,74,74,74,162,21,10,251,434,213,440;-850,,,,,,,,,,5,19,473;-820,1,11,74,9,5,161;-780,3,15,73,3,5,162;-760,7,19,73,12,10,161,2,2,215;-740,10,8,73,8,12,162;-700,10,11,73,8,10,161;-660,22,39,73,33,31,160,23,9,252,254,442,444;-620,5,12,73,52,2,159;-580,2,3,73,3,12,159;-560,7,16,72,22,5,159,6,5,256;-540,5,8,72,12,6,160;-500,6,13,72,13,3,159;-460,45,93,72,35,135,159,17,22,240,110,163,433;-454,,,,,,,,,,6,4,466;-420,6,73,72,8,15,158;-380,22,12,72,11,4,158;-360,23,32,72,8,7,157,14,10,244;-340,14,14,72,10,18,158;-300,7,11,71,15,8,157;-260,16,25,71,23,47,157,78,20,228,16,9,391;-256,,,,,,,,,,1,,463;-220,6,13,71,11,5,156;-180,8,4,71,16,3,156;-160,11,10,71,8,2,156,6,5,236;-140,8,11,71,5,14,156;-100,9,5,70,10,11,157;-60,73,110,70,53,47,156,55,46,239,96,103,423;-58,,,,,,,,,,1,2,460;-20,6,18,70,12,10,156;20,16,4,70,16,6,155;40,9,4,70,20,6,156,7,5,219;60,10,8,69,11,5,155;100,15,13,69,7,14,154;139,,,,,,,,,,4,3,454;140,37,21,69,46,39,154,26,32,257,59,41,390;180,12,17,69,14,8,152;220,11,19,69,17,5,152;240,10,9,68,16,119,152,20,7,232;260,18,12,68,8,9,152;300,34,10,68,18,4,151;337,,,,,,,,,,,2,452;340,117,82,68,205,50,151,89,18,251,1002,898,438;380,17,7,68,4,14,150;420,16,15,68,7,4,150;440,16,12,67,28,6,150,18,4,235;460,24,5,67,7,2,149;500,10,4,67,12,1,150;540,53,9,67,26,18,149,37,8,226,37,11,402;580,17,7,67,9,10,148;640,39,2,66,24,4,147,24,3,222;733,,,,,,,,,,4,2,496;740,181,31,66,89,32,147,43,3,230,451,71,386;940,39,3,65,75,8,146,41,5,245,34,5,392;1129,,,,,,,,,,22,5,446;1140,169,9,64,95,26,145,52,6,226,389,231,440;1340,57,1,63,122,29,143,46,2,221,641,148,432;1524,,,,,,,,,,86,3,502;1540,74,1,62,149,51,142,39,1,213,214,165,415;1740,21,,61,43,4,140,92,1,220,36,5,366;1920,,,,,,,,,,2,,435;1940,71,9,60,33,23,139,68,1,209,163,39,409;2118,,,,,,,,,,3,2,433;2140,31,,59,28,,138,57,,229,49,,348;2316,,,,,,,,,,29,1,501;2340,47,3,59,680,49,136,218,3,221,1950,2634,429;2540,62,,58,15,4,135,55,,222,39,1,352;2711,,,,,,,,,,5,5,496;2740,109,,59,53,28,134,53,,250,378,92,446;2940,37,,59,24,3,131,15,,179;3107,,,,,,,,,,25,6,427;3140,49,,59,159,7,130,23,,201,259,119,411;3340,31,,61,29,8,129,91,,224,218,111,391;3503,,,,,,,,,,10,2,421;3540,47,1,62,481,33,128,25,2,192,427,163,424;3740,5,,63,19,,128,14,,171;3898,,,,,,,,,,7,1,463;3940,24,,65,81,14,128,42,,204,364,56,448;4096,,,,,,,,,,7,20,419;4140,13,2,67,40,,129,19,,170;4294,,,,,,,,,,41,7,418;4340,69,,68,96,12,130,189,11,243,1940,844,409;4540,51,,68,35,,131,5,,169;4690,,,,,,,,,,87,8,439;4740,24,,67,62,35,132,18,,169,674,50,391;4940,17,,70,54,6,134,9,5,170;5085,,,,,,,,,,17,6,414;5140,11,,72,34,8,136,8,,169,265,136,448;5340,35,,75,34,6,138,172,,261,500,188,396;5481,,,,,,,,,,2,,413;5540,6,5,77,15,5,141,17,,172,508,70,404;5740,29,,80,5,,144;5877,,,,,,,,,,20,,412;6070,51,,85,421,4,152,3,,179,216,28,399;6438,12,,89,417,11,158,209,,241,2507,467,402;6806,10,,93,82,1,162,6,,189,1096,157,403;7174,29,,97,49,3,169,73,,220,912,475,394;7541,1,,102,94,1,177,12,,199,390,55,374;7909,,,,53,13,185,12,,205,345,38,399;8277,36,,111,53,2,189,38,,269,3130,719,406;8645,,,,40,9,196,41,,221,2062,27,405;9013,6,,120,47,2,201,,,,349,23,395;9381,87,,124,329,3,207,43,1,267,533,209,405;9749,,,,4,1,214,,,,30,,410;10117,5,,133,39,3,220,,,,150,56,419;10484,110,,137,1463,13,226,58,,315,2403,1093,420;10852,,,,14,,226,,,,88,20,422;11220,30,,146,514,,234,87,,263,291,56,409;11588,,,,17,4,241,,,,80,34,439;11956,,,,52,1,248,,,,291,127,442;12324,8,,158,108,,254,16,,286,1650,412,413;12692,,,,41,2,261,,,,80,25,448;13060,,,,41,,268,,,,72,11,457;13427,1,,170,99,2,272,,,,385,127,457;13795,,,,5,1,267,,,,61,1,464;14163,2,,180,73,1,275,11,,358,2130,362,469;14531,,,,,,,,,,15,,476;14899,,,,93,2,284,,,,101,,483;15267,,,,39,,293,,,,499,21,485;15635,,,,52,,298,,,,30,,482;16003,,,,12,,304,,,,95,5,510;16370,2,,203,135,3,311,,,,1327,49,503;16738,,,,,,,,,,69,,506;17106,,,,,,,,,,48,,522;17474,,,,16,,328,,,,143,,517;17842,,,,,,,,,,29,,524;18210,,,,34,,341,,,,1477,1,526;18578,,,,,,,,,,95,,536;18946,,,,,,,,,,3,,575;19313,,,,9,,357,,,,146,,547;19681,,,,,,,,,,28,,545;20049,,,,,,,,,,39,,554;20417,,,,7,,376,,,,855,,564;20785,,,,,,,,,,58,,573;21153,,,,,,,,,,18,,580;21521,,,,5,,392,,,,187,,585;21888,,,,,,,,,,8,,586;22256,,,,36,,404,,,,1528,,595;22992,,,,,,,,,,1,,644;23360,,,,,,,,,,712,,618;23728,,,,,,,,,,4,,655;24464,,,,,,,,,,1315,,636;24831,,,,,,,,,,2,,671;25199,,,,,,,,,,82,,647;25935,,,,,,,,,,5,,697;26303,,,,19,,464,,,,903,,663;26671,,,,,,,,,,5,,707;27407,,,,,,,,,,291,,689;28510,,,,50,,497,,,,336,,704;29246,,,,,,,,,,62,,718;29982,,,,,,,,,,1,,766;30350,,,,,,,,,,602,,737;31453,,,,,,,,,,125,,757;31821,,,,,,,,,,1,,797;32189,,,,,,,,,,1187,,770;32925,,,,,,,,,,1,,816;33293,,,,,,,,,,80,,781;34396,,,,,,,,,,1198,,806;35500,,,,,,,,,,90,,755;36236,,,,,,,,,,152,,827;37339,,,,,,,,,,32,,846;38443,,,,,,,,,,252,,870;39179,,,,,,,,,,7,,870;40282,,,,,,,,,,220,,887;40650,,,,,,,,,,1,,841;41386,,,,,,,,,,1,,912;42489,,,,,,,,,,467,,837;44329,,,,,,,,,,73,,833;46168,,,,,,,,,,285,,956;48375,,,,,,,,,,218,,894;50215,,,,,,,,,,560,,916;52422,,,,,,,,,,53,,952;54261,,,,,,,,,,353,,1053;56469,,,,,,,,,,88,,1091;58308,,,,,,,,,,240,,1067;60515,,,,,,,,,,92,,1103;62355,,,,,,,,,,94,,1130;64194,,,,,,,,,,96,,1110;64562,,,,,,,,,,54,,1198;66401,,,,,,,,,,474,,1184",
+  "vista_corta": {
+    "dias": 7,
+    "hasta": "2026-12-09",
+    "vencimientos": [
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09"
+    ],
+    "frontera": 27379.2227,
+    "regimen": "positiva",
+    "gex_en_precio": 62160501.9843,
+    "muro_calls": {
+      "strike": 27500.0,
+      "open_interest": 384.0,
+      "gex": 69062570.7597,
+      "distancia_puntos": 85.0,
+      "distancia_sigma": 0.2311
+    },
+    "muro_puts": {
+      "strike": 27400.0,
+      "open_interest": 200.0,
+      "gex": -44729736.1707,
+      "distancia_puntos": -15.0,
+      "distancia_sigma": -0.0408
+    },
+    "sin_muro": {},
+    "combinado": {
+      "tipo": "positivo",
+      "texto": "Positivo (corto y completo)",
+      "franja": null
+    }
+  },
+  "journal_dia": {
+    "regimen_observado": "",
+    "freno_en": ""
+  },
+  "fiabilidad": {
+    "hay": false,
+    "estudio": false,
+    "indice": "NQ",
+    "n_minimo": 20,
+    "nota_ruptura": null,
+    "nota_indice": "El NQ aún no tiene estudio de fiabilidad (hacen falta escaleras pasadas y velas): los niveles salen sin etiquetas de régimen."
+  },
+  "tradingview": "ESCNQ1|fecha=2026-12-03|contrato=NQZ2026|roll=2026-12-10|ref=27415|flip=27356|68=27047-27783|95=26679-28151|C=28000@2872/2728|R=27750@870/184|O=27700@706/276|R=27600@768/143|RI=27500@1402/1084|O=27250@329/537|A=27200@570/425|O=27100@427/481|AP=27000@1892/2733|A=26750@69/1001|G=27310-27310",
+  "tradingview_esc2": "ESC2|sym=NQ|fecha=2026-12-03|contrato=NQZ2026|roll=2026-12-10|ref=27415|flip=27356|68=27047-27783|95=26679-28151|w=18|fc=27379|mc=27500|mp=27400|rc=P|ch=C:D:1137:C498:C639|va=C:309|L=RI:27500-27500:P:1402/1084:261204_35,261211_24,261203_16:-:27482-27518:c:f:-:O|L=AP:27000-27000:P:1892/2733:261218_57,261211_14,261204_12:-:26982-27018:-:f:-:-|L=C:28000-28000:P:2872/2728:261218_44,261204_29,261211_13:-:27982-28018:-:d:-:-|L=A:27200-27200:S:570/425:261203_56,261218_30,261211_9:-:27182-27218:-:-:-:c|L=O:27100-27100:S:427/481:261204_36,261203_25,261218_23:-:27082-27118:-:-:-:c|L=R:27750-27750:S:870/184:261218_46,261204_24,261211_10:-:27732-27768:-:-:-:c|L=O:27250-27250:M:329/537:261218_58,261203_18,261211_10:-:27232-27268:-:-:-:c|L=R:27600-27600:M:768/143:261203_48,261211_23,261204_12:-:27582-27618:-:-:-:c|L=O:27700-27700:M:706/276:261203_43,261204_23,261218_15:-:27682-27718:-:-:-:c|L=A:26750-26750:M:69/1001:261218_74,261204_15,261211_3:-:26732-26768:-:-:-:c|LX=C:28500-28500:P:2298/879:261218_67,261215_9,261214_9:-:28482-28518|LX=AP:26000-26000:P:306/2467:261218_84,261211_7,261204_3:-:25982-26018|LX=A:26500-26500:S:817/1598:261218_63,261211_25,261204_6:-:26482-26518|Z=27305-27315|VP=VAL:25060:20261125|VP=POC:25135:20261125|VP=VAH:25860:20261125|VP=VAL:26365:20261127|VP=POC:26560:20261127|VP=VAL:26970:20261130|VP=POC:27020:20261130|KL=27000:O|KL=27500:N|gv=1;27415;27415;0.25;0.00107474;0.00504299;0.0135023;0.0406935;0;0;20;-99510,,,,,,,,,,,18,5898;-91785,,,,,,,,,,,1,4478;-89577,,,,,,,,,,,4,4185;-87738,,,,,,,,,,,20,3983;-85531,,,,,,,,,,,39,3740;-83691,,,,,,,,,,,111,3573;-81852,,,,,,,,,,,1,3407;-81484,,,,,,,,,,,51,3366;-79645,,,,,,,,,,,181,3198;-77805,,,,,,,,,,,196,3066;-75598,,,,,,,,,,,24,2895;-73759,,,,,,,,,,,47,2779;-71551,,,,,,,,,,,86,2627;-69712,,,,,,,,,,,120,2522;-67505,,,,,,,,,,,279,2385;-65665,,,,,,,,,,,87,2291;-63826,,,,,,,,,,,158,2273;-61619,,,,,,,,,,,1133,2148;-60147,,,,,,,,,,,70,2071;-59780,,,,,,,,,,,153,2062;-57572,,,,,,,,,,,170,1997;-56101,,,,,,,,,,,31,1960;-55733,,,,,,,,,,,210,1951;-54261,,,,,,,,,,,2,1906;-53526,,,,,,,,,,,670,1869;-52422,,,,,,,,,,,12,1854;-51686,,,,,,,,,,,274,1832;-49479,,,,,,,,,,,177,1757;-48375,,,,,,,,,,,1,1737;-47640,,,,,,,,,,,52,1703;-46536,,,,,,,,,,,20,1675;-45800,,,,,,,,,,,189,1654;-44697,,,,,,,,,,,60,1626;-43593,,,,,,,,,,,176,1583;-42489,,,,,,,,,,,57,1679;-41754,,,,,,,,,,,93,1542;-40650,,,,,,,,,,,18,1628;-40282,,,,,,,,,,,99,1493;-39546,,27,617,,7,945,,26,1153,,163,1482;-38811,,,,,,,,,,,151,1462;-38443,,,,,,,,,,,5,1449;-37707,,,,,31,895,,5,1209,,498,1426;-36603,,,,,,,,,,,34,1395;-35500,,,,,26,833,,27,1142,,139,1336;-34764,,,,,,,,,,,114,1352;-34396,,,,,,,,,,,7,1329;-33660,,,,,164,785,,22,1057,,891,1319;-32557,,,,,,,,,,,128,1291;-31821,,28,478,,177,765,,16,1036,,174,1248;-31453,,,,,,,,,,,15,1245;-30717,,,,,,,,,,,70,1240;-30350,,,,,,,,,,,15,1215;-29614,,44,441,,167,740,,24,976,3,597,1177;-28510,,,,,,,,,,2,47,1170;-27774,,15,411,,129,702,,48,896,61,485,1153;-27407,,,,,,,,,,,1,1133;-26671,,,,,,,,,,51,339,1121;-25567,,33,376,,288,651,,20,808,6,974,1080;-24831,,,,,,,,,,,101,1069;-24464,,,,,,,,,,,8,1047;-23728,,29,347,,231,602,,167,791,25,694,1022;-23360,,,,,,,,,,,28,1031;-22992,,,,,,,,,,,17,1020;-22624,,16,329,,54,577,,10,749,178,289,1003;-22256,,,,,,,,,,,2,985;-21888,,,,,,,,,,,7,1017;-21521,,15,314,,517,551,,78,759,165,856,959;-21153,,,,,15,546,,,,,31,861;-20785,,7,301,,85,533,,8,751,,148,943;-20417,,,,,8,525,,,,,16,890;-20049,,,,,18,518,,,,,21,884;-19681,,12,286,,119,513,,26,644,3,649,913;-19313,,8,279,,16,502,,3,717,,30,908;-18946,,3,273,,33,490,,35,702,,20,888;-18578,,7,269,,69,484,,16,648,,296,880;-18210,,13,263,,43,473,,24,679,,18,849;-17842,,31,257,,299,467,,124,652,10,1748,867;-17474,,4,251,,16,458,,2,616,,2,788;-17106,,21,246,,13,447,,15,648,,143,831;-16738,,10,252,,77,437,,40,599,,317,853;-16370,,9,246,,63,433,,19,606,,154,828;-16003,,7,240,,65,423,,54,627,,48,790;-15635,,19,236,,248,412,,104,563,4,1222,802;-15267,,2,236,,35,404,,34,593,4,49,775;-14899,,6,231,,39,396,,21,497,,45,765;-14531,,16,225,,25,386,,49,524,,189,758;-14163,,7,223,,40,377,,21,458,,46,710;-13795,,56,219,1,1692,368,,83,541,35,1058,747;-13427,,8,213,,49,360,,6,522,,58,713;-13060,,22,208,,12,354,,48,488,,25,657;-12692,,1,202,,91,344,1,36,531,2,344,707;-12324,,9,196,,433,335,2,58,483,,138,682;-11956,,13,193,,90,325,3,134,458,,150,655;-11588,,19,188,1,1147,319,,82,448,10,874,682;-11220,,8,182,,40,310,,76,479,,166,681;-10852,1,2,175,2,550,300,1,51,443,2,135,645;-10484,,20,170,7,200,293,,45,447,3,375,614;-10117,4,13,166,4,206,287,,114,387,7,243,616;-9749,4,95,161,9,484,278,3,241,375,191,1589,640;-9381,2,31,155,9,80,270,5,111,381,4,170,583;-9013,4,11,149,8,359,263,,102,441,9,198,562;-8645,,39,146,8,179,254,,33,377,17,352,612;-8277,,44,140,19,106,247,1,108,367,60,157,567;-7909,,45,134,37,126,240,2,83,346,41,249,562;-7541,2,86,129,39,338,233,3,177,325,326,659,582;-7174,,61,125,30,161,228,4,60,312,24,440,539;-6806,,25,119,16,169,224,2,81,348,56,859,566;-6438,1,443,115,36,107,219,6,208,289,17,216,549;-6070,11,10,109,13,111,214,4,106,312,259,290,552;-5860,,14,106,6,23,212,1,30,340,17,55,545;-5820,,,,,1,210;-5796,,,,,,,,,,,4,555;-5780,,,,,2,211;-5760,,2,105,6,4,211,,11,295;-5740,,,,,2,209;-5700,,6,104,,7,210;-5660,3,138,104,52,325,208,4,140,324,245,1856,556;-5620,,,,,6,208;-5598,,,,,,,,,,,6,549;-5580,,,,,1,209;-5560,,2,102,6,6,207,,5,287;-5500,,,,,4,208;-5460,,19,101,12,46,208,,50,326,24,68,528;-5420,,,,,3,207;-5380,,2,101,,5,205;-5360,,1,100,,17,207,,6,300;-5340,,,,,2,205;-5300,,1,100,,2,205;-5260,2,173,99,24,40,206,1,54,315,85,151,525;-5220,,,,,3,205;-5202,,,,,,,,,,,43,544;-5180,,2,98,,4,205;-5160,,,,,,,,13,330;-5100,,1,98;-5060,,20,97,15,68,204,5,49,325,5,27,477;-5020,,,,,6,202;-4980,,,,,5,202;-4960,1,3,96,2,11,202,,15,324;-4940,,3,96,,5,203;-4900,,3,96,,11,202;-4860,1,13,95,26,211,202,34,65,349,91,318,484;-4820,,,,,6,201;-4806,,,,,,,,,,8,59,537;-4780,,,,,1,202;-4760,1,2,94,,4,200,,13,310;-4740,,3,95,,1,201;-4700,,,,,3,201;-4660,5,5,94,15,100,199,22,33,328,52,318,520;-4620,,,,,5,200;-4580,,,,,2,200;-4560,,,,9,17,200,,11,294;-4540,,,,,2,198;-4500,,2,92,,2,199;-4460,3,44,92,46,75,197,7,47,285,238,219,518;-4420,,1,92,,1,197;-4411,,,,,,,,,,1,5,511;-4380,,4,92,,2,198;-4360,2,,92,,5,198,,5,316;-4340,,2,91,,5,198;-4300,,4,91,,6,197;-4260,63,6,91,12,22,197,12,34,306,7,36,465;-4220,,6,91,,2,195;-4180,,2,90,,1,196;-4160,3,4,90,3,13,196,,6,273;-4140,,,,,3,194;-4100,,9,90,,3,195;-4060,1,49,89,35,111,194,16,20,324,37,152,520;-4020,,11,89,,1,193;-4015,,,,,,,,,,,2,497;-3980,1,2,89,,4,194;-3960,42,12,89,3,9,192,,3,274;-3940,,4,89,1,5,193;-3900,,3,88,,4,192;-3860,3,10,88,19,25,191,4,9,293,1,24,428;-3820,,6,88,,1,193;-3817,,,,,,,,,,3,2,520;-3780,,5,88,1,10,192;-3760,21,12,88,11,20,192,1,2,249;-3740,,3,88,,2,190;-3700,,3,87;-3660,99,121,87,71,190,190,9,65,272,668,1168,491;-3620,,1,87,,3,190;-3619,,,,,,,,,,,37,520;-3580,,6,87,,36,190;-3560,2,3,86,3,10,189,,11,275;-3540,,,,,6,188;-3500,,5,86,,5,189;-3460,7,26,86,24,19,189,3,8,300,4,44,447;-3420,1,8,86,,9,188;-3380,,,,,3,187;-3360,8,7,86,3,27,188,,3,296;-3340,,46,85,,5,188;-3300,1,2,85,,1,187;-3260,3,81,85,71,38,186,16,96,290,48,462,487;-3224,,,,,,,,,,102,2,484;-3220,1,5,85;-3180,1,6,85,1,21,185;-3160,6,8,85,7,16,184,,13,267;-3140,1,15,85,1,20,184;-3100,,4,84,2,11,184;-3060,16,18,84,9,11,185,6,36,265,11,27,430;-3020,1,22,84,,8,184;-2980,1,15,84;-2960,13,17,84,3,25,184,,4,248;-2940,1,8,83,1,6,183;-2900,,11,83,1,5,182;-2860,13,67,83,51,64,181,18,28,289,127,179,464;-2828,,,,,,,,,,9,19,507;-2820,,10,83,6,5,182;-2780,,10,83,3,3,182;-2760,3,42,83,9,10,180,,10,250;-2740,1,7,83,,8,181;-2700,2,22,83,2,4,181;-2660,6,30,83,29,140,181,,48,282,35,775,502;-2620,,16,82,7,5,179;-2580,,13,82,,6,180;-2560,3,11,82,7,5,178,1,6,250;-2540,,14,82,,11,179;-2500,,22,82,1,5,179;-2460,8,40,82,32,103,177,12,77,255,91,310,477;-2432,,,,,,,,,,2,1,500;-2420,,11,82,3,7,177;-2380,,13,81,,8,176;-2360,6,10,81,7,10,176,1,9,263;-2340,,27,81,1,3,177;-2300,,16,81,,6,176;-2260,4,15,81,43,103,176,3,28,318,7,13,416;-2235,,,,,,,,,,,1,497;-2220,,13,81,1,15,175;-2180,4,14,80,2,17,176;-2160,1,11,80,6,27,175,1,9,247;-2140,4,18,80,1,8,175;-2100,2,17,80,3,1,175;-2060,20,63,80,29,58,174,14,74,268,131,226,444;-2037,,,,,,,,,,,4,474;-2020,1,4,80,2,7,174;-1980,2,6,79,3,15,172;-1960,3,27,79,5,28,173,,4,256;-1940,,7,79,5,2,173;-1900,3,5,79,3,7,172;-1860,22,27,79,18,54,171,6,15,273,21,45,437;-1839,,,,,,,,,,2,2,490;-1820,2,3,79,4,14,171;-1780,1,9,78,5,4,170;-1760,7,11,78,309,312,171,2,8,257;-1740,,2,78,12,8,171;-1700,1,5,78,12,12,171;-1660,97,212,78,191,277,170,103,62,267,1504,2138,480;-1641,,,,,,,,,,5,7,474;-1620,2,7,77,5,14,169;-1580,5,1,77,2,32,170;-1560,5,10,77,13,25,168,2,16,243;-1540,1,19,77,2,8,169;-1500,1,9,77,3,21,168;-1460,9,25,77,32,30,169,16,8,265,66,55,455;-1420,1,5,77,2,2,168;-1380,1,7,76,10,10,167;-1360,4,12,76,8,20,168,4,3,262;-1340,3,9,76,4,8,167;-1300,1,13,76,6,3,166;-1260,20,116,76,60,181,167,5,49,223,334,138,448;-1245,,,,,,,,,,6,4,476;-1220,,12,75,3,13,166;-1180,2,16,75,4,6,165;-1160,12,8,75,4,15,165,2,9,233;-1140,3,9,75,5,7,164;-1100,1,6,75,6,6,165;-1060,35,30,75,34,87,164,20,33,257,31,30,430;-1048,,,,,,,,,,1,1,476;-1020,5,6,74,11,11,163;-980,1,13,74,4,12,163;-960,6,28,74,20,11,163,6,5,248;-940,4,10,74,11,11,164;-900,4,16,74,11,22,163;-860,35,125,74,74,74,162,21,10,251,434,213,440;-850,,,,,,,,,,5,19,473;-820,1,11,74,9,5,161;-780,3,15,73,3,5,162;-760,7,19,73,12,10,161,2,2,215;-740,10,8,73,8,12,162;-700,10,11,73,8,10,161;-660,22,39,73,33,31,160,23,9,252,254,442,444;-620,5,12,73,52,2,159;-580,2,3,73,3,12,159;-560,7,16,72,22,5,159,6,5,256;-540,5,8,72,12,6,160;-500,6,13,72,13,3,159;-460,45,93,72,35,135,159,17,22,240,110,163,433;-454,,,,,,,,,,6,4,466;-420,6,73,72,8,15,158;-380,22,12,72,11,4,158;-360,23,32,72,8,7,157,14,10,244;-340,14,14,72,10,18,158;-300,7,11,71,15,8,157;-260,16,25,71,23,47,157,78,20,228,16,9,391;-256,,,,,,,,,,1,,463;-220,6,13,71,11,5,156;-180,8,4,71,16,3,156;-160,11,10,71,8,2,156,6,5,236;-140,8,11,71,5,14,156;-100,9,5,70,10,11,157;-60,73,110,70,53,47,156,55,46,239,96,103,423;-58,,,,,,,,,,1,2,460;-20,6,18,70,12,10,156;20,16,4,70,16,6,155;40,9,4,70,20,6,156,7,5,219;60,10,8,69,11,5,155;100,15,13,69,7,14,154;139,,,,,,,,,,4,3,454;140,37,21,69,46,39,154,26,32,257,59,41,390;180,12,17,69,14,8,152;220,11,19,69,17,5,152;240,10,9,68,16,119,152,20,7,232;260,18,12,68,8,9,152;300,34,10,68,18,4,151;337,,,,,,,,,,,2,452;340,117,82,68,205,50,151,89,18,251,1002,898,438;380,17,7,68,4,14,150;420,16,15,68,7,4,150;440,16,12,67,28,6,150,18,4,235;460,24,5,67,7,2,149;500,10,4,67,12,1,150;540,53,9,67,26,18,149,37,8,226,37,11,402;580,17,7,67,9,10,148;640,39,2,66,24,4,147,24,3,222;733,,,,,,,,,,4,2,496;740,181,31,66,89,32,147,43,3,230,451,71,386;940,39,3,65,75,8,146,41,5,245,34,5,392;1129,,,,,,,,,,22,5,446;1140,169,9,64,95,26,145,52,6,226,389,231,440;1340,57,1,63,122,29,143,46,2,221,641,148,432;1524,,,,,,,,,,86,3,502;1540,74,1,62,149,51,142,39,1,213,214,165,415;1740,21,,61,43,4,140,92,1,220,36,5,366;1920,,,,,,,,,,2,,435;1940,71,9,60,33,23,139,68,1,209,163,39,409;2118,,,,,,,,,,3,2,433;2140,31,,59,28,,138,57,,229,49,,348;2316,,,,,,,,,,29,1,501;2340,47,3,59,680,49,136,218,3,221,1950,2634,429;2540,62,,58,15,4,135,55,,222,39,1,352;2711,,,,,,,,,,5,5,496;2740,109,,59,53,28,134,53,,250,378,92,446;2940,37,,59,24,3,131,15,,179;3107,,,,,,,,,,25,6,427;3140,49,,59,159,7,130,23,,201,259,119,411;3340,31,,61,29,8,129,91,,224,218,111,391;3503,,,,,,,,,,10,2,421;3540,47,1,62,481,33,128,25,2,192,427,163,424;3740,5,,63,19,,128,14,,171;3898,,,,,,,,,,7,1,463;3940,24,,65,81,14,128,42,,204,364,56,448;4096,,,,,,,,,,7,20,419;4140,13,2,67,40,,129,19,,170;4294,,,,,,,,,,41,7,418;4340,69,,68,96,12,130,189,11,243,1940,844,409;4540,51,,68,35,,131,5,,169;4690,,,,,,,,,,87,8,439;4740,24,,67,62,35,132,18,,169,674,50,391;4940,17,,70,54,6,134,9,5,170;5085,,,,,,,,,,17,6,414;5140,11,,72,34,8,136,8,,169,265,136,448;5340,35,,75,34,6,138,172,,261,500,188,396;5481,,,,,,,,,,2,,413;5540,6,5,77,15,5,141,17,,172,508,70,404;5740,29,,80,5,,144;5877,,,,,,,,,,20,,412;6070,51,,85,421,4,152,3,,179,216,28,399;6438,12,,89,417,11,158,209,,241,2507,467,402;6806,10,,93,82,1,162,6,,189,1096,157,403;7174,29,,97,49,3,169,73,,220,912,475,394;7541,1,,102,94,1,177,12,,199,390,55,374;7909,,,,53,13,185,12,,205,345,38,399;8277,36,,111,53,2,189,38,,269,3130,719,406;8645,,,,40,9,196,41,,221,2062,27,405;9013,6,,120,47,2,201,,,,349,23,395;9381,87,,124,329,3,207,43,1,267,533,209,405;9749,,,,4,1,214,,,,30,,410;10117,5,,133,39,3,220,,,,150,56,419;10484,110,,137,1463,13,226,58,,315,2403,1093,420;10852,,,,14,,226,,,,88,20,422;11220,30,,146,514,,234,87,,263,291,56,409;11588,,,,17,4,241,,,,80,34,439;11956,,,,52,1,248,,,,291,127,442;12324,8,,158,108,,254,16,,286,1650,412,413;12692,,,,41,2,261,,,,80,25,448;13060,,,,41,,268,,,,72,11,457;13427,1,,170,99,2,272,,,,385,127,457;13795,,,,5,1,267,,,,61,1,464;14163,2,,180,73,1,275,11,,358,2130,362,469;14531,,,,,,,,,,15,,476;14899,,,,93,2,284,,,,101,,483;15267,,,,39,,293,,,,499,21,485;15635,,,,52,,298,,,,30,,482;16003,,,,12,,304,,,,95,5,510;16370,2,,203,135,3,311,,,,1327,49,503;16738,,,,,,,,,,69,,506;17106,,,,,,,,,,48,,522;17474,,,,16,,328,,,,143,,517;17842,,,,,,,,,,29,,524;18210,,,,34,,341,,,,1477,1,526;18578,,,,,,,,,,95,,536;18946,,,,,,,,,,3,,575;19313,,,,9,,357,,,,146,,547;19681,,,,,,,,,,28,,545;20049,,,,,,,,,,39,,554;20417,,,,7,,376,,,,855,,564;20785,,,,,,,,,,58,,573;21153,,,,,,,,,,18,,580;21521,,,,5,,392,,,,187,,585;21888,,,,,,,,,,8,,586;22256,,,,36,,404,,,,1528,,595;22992,,,,,,,,,,1,,644;23360,,,,,,,,,,712,,618;23728,,,,,,,,,,4,,655;24464,,,,,,,,,,1315,,636;24831,,,,,,,,,,2,,671;25199,,,,,,,,,,82,,647;25935,,,,,,,,,,5,,697;26303,,,,19,,464,,,,903,,663;26671,,,,,,,,,,5,,707;27407,,,,,,,,,,291,,689;28510,,,,50,,497,,,,336,,704;29246,,,,,,,,,,62,,718;29982,,,,,,,,,,1,,766;30350,,,,,,,,,,602,,737;31453,,,,,,,,,,125,,757;31821,,,,,,,,,,1,,797;32189,,,,,,,,,,1187,,770;32925,,,,,,,,,,1,,816;33293,,,,,,,,,,80,,781;34396,,,,,,,,,,1198,,806;35500,,,,,,,,,,90,,755;36236,,,,,,,,,,152,,827;37339,,,,,,,,,,32,,846;38443,,,,,,,,,,252,,870;39179,,,,,,,,,,7,,870;40282,,,,,,,,,,220,,887;40650,,,,,,,,,,1,,841;41386,,,,,,,,,,1,,912;42489,,,,,,,,,,467,,837;44329,,,,,,,,,,73,,833;46168,,,,,,,,,,285,,956;48375,,,,,,,,,,218,,894;50215,,,,,,,,,,560,,916;52422,,,,,,,,,,53,,952;54261,,,,,,,,,,353,,1053;56469,,,,,,,,,,88,,1091;58308,,,,,,,,,,240,,1067;60515,,,,,,,,,,92,,1103;62355,,,,,,,,,,94,,1130;64194,,,,,,,,,,96,,1110;64562,,,,,,,,,,54,,1198;66401,,,,,,,,,,474,,1184",
+  "volumen_previo": {
+    "nota": "Solo referencia visual: sin ventaja estable en el estudio del 15-nov-2026; no son niveles de la escalera.",
+    "sesiones": [
+      "2026-11-25",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02"
+    ],
+    "faltan": [],
+    "mitigacion_hasta": "2026-12-03T02:32:00+00:00",
+    "tramo_puntos": 5,
+    "niveles": [
+      {
+        "tipo": "VAL",
+        "precio": 25060.0,
+        "dia": "2026-11-25"
+      },
+      {
+        "tipo": "POC",
+        "precio": 25135.0,
+        "dia": "2026-11-25"
+      },
+      {
+        "tipo": "VAH",
+        "precio": 25860.0,
+        "dia": "2026-11-25"
+      },
+      {
+        "tipo": "VAL",
+        "precio": 26365.0,
+        "dia": "2026-11-27"
+      },
+      {
+        "tipo": "POC",
+        "precio": 26560.0,
+        "dia": "2026-11-27"
+      },
+      {
+        "tipo": "VAL",
+        "precio": 26970.0,
+        "dia": "2026-11-30"
+      },
+      {
+        "tipo": "POC",
+        "precio": 27020.0,
+        "dia": "2026-11-30"
+      }
+    ]
+  }
+}
