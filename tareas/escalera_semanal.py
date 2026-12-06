@@ -188,8 +188,9 @@ def vista(df, ref, lo, hi, iv, t_semana, config, n=8):
     }
 
 
-def calcular_semana(df, info, liq_viernes, lunes, config):
-    primera, ultima, previo, boletin = fechas_semana(lunes)
+def calcular_semana(df, info, liq_viernes, lunes, config, boletin=None):
+    primera, ultima, previo, normal = fechas_semana(lunes)
+    boletin = boletin or normal
     df, ref, contrato = preparar(df, boletin, primera, liq_viernes, info.get("futuros", {}), config)
     semana = df[df["vencimiento"] <= ultima]
     if semana.empty:
@@ -308,10 +309,9 @@ def generar(indice, lunes, cliente, hoy):
     config["gamma_flip"] = dict(config["gamma_flip"], rango_pct=2 * config["gamma_flip"]["rango_pct"],
                                 pasos=2 * config["gamma_flip"]["pasos"] - 1)
     primera, ultima, previo, boletin = fechas_semana(lunes)
-    coste = asegurar_datos(cliente, indice, boletin, previo, hoy) if cliente else 0.0
-    df, info = databento_oi.leer(boletin, indice=indice)
+    coste, df, info, boletin = leer_boletin(cliente, indice, boletin, previo, hoy)
     liq = liquidacion_futuros(indice, previo)
-    r = calcular_semana(df, info, liq, lunes, config)
+    r = calcular_semana(df, info, liq, lunes, config, boletin)
     txt = texto(r)
     tv = esc2_semanal(df, info, r, config)
     (RAIZ / f"SEMANA_{indice}_TV.txt").write_text(tv + "\n", encoding="utf-8")
