@@ -301,6 +301,37 @@ def esc2_semanal(df, info, r, config):
 
 
 # --- Principal --------------------------------------------------------------------
+def _oi_vivo(df, desde):
+    return float(df.loc[df["vencimiento"] > desde, "open_interest"].sum())
+
+
+def leer_boletin(cliente, indice, boletin, previo, hoy, minimo=0.5):
+    """(coste, tabla, info, boletín usado). Si el boletín normal no trae el open interest o trae
+    mucho menos que el día hábil anterior (el 3-dic-2026 Databento solo tenía una parte del OI del
+    NQ y nada del ES), usa el del día anterior: es un día más viejo, pero completo."""
+    from fuentes import databento_oi
+    anterior = anterior_habil(boletin - timedelta(days=1))
+    coste, tablas = 0.0, {}
+    for b in (boletin, anterior):
+        try:
+            coste += asegurar_datos(cliente, indice, b, previo, hoy) if cliente else 0.0
+            tablas[b] = databento_oi.leer(b, indice=indice)
+        except Exception as e:
+            logging.info("Escalera semanal %s: boletín del %s no disponible (%s)", indice, b, e)
+    if not tablas:
+        raise ErrorDatos(f"No hay open interest ni del {boletin} ni del {anterior}.")
+    if boletin in tablas and anterior in tablas:
+        nuevo, viejo = _oi_vivo(tablas[boletin][0], previo), _oi_vivo(tablas[anterior][0], previo)
+        if nuevo >= minimo * viejo:
+            return (coste, *tablas[boletin], boletin)
+        logging.info("Escalera semanal %s: el OI del %s (%.0f) es menos del %.0f %% del del %s (%.0f): uso el del %s",
+                     indice, boletin, nuevo, minimo * 100, anterior, viejo, anterior)
+        print(f"{indice}: el OI del {boletin} está incompleto ({nuevo:.0f} frente a {viejo:.0f}): uso el del {anterior}.")
+        return (coste, *tablas[anterior], anterior)
+    b = next(iter(tablas))
+    return (coste, *tablas[b], b)
+
+
 def generar(indice, lunes, cliente, hoy):
     from fuentes import databento_oi
     from salida import historico
