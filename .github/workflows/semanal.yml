@@ -8,6 +8,10 @@ on:
     - cron: "7 6 * * 0"
     - cron: "37 7 * * 0"
     - cron: "17 9 * * 0"
+    # El 29-nov GitHub no lanzó ninguna de las del domingo: también el sábado (los datos ya son los mismos)
+    - cron: "23 10 * * 6"
+    - cron: "43 15 * * 6"
+    - cron: "13 20 * * 6"
   workflow_dispatch:
     inputs:
       forzar:
