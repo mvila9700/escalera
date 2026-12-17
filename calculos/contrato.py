@@ -6,9 +6,11 @@ Contrato de futuros al que se refieren los niveles y aviso de cambio de contrato
 - Los futuros trimestrales del NQ y del ES vencen el tercer viernes del mes. El
   "roll" (el volumen pasa al siguiente contrato) es 8 días antes, en jueves.
 - Entre el roll y el vencimiento, las opciones de esa semana siguen siendo
-  sobre el contrato viejo, pero la mayoría opera ya el nuevo: en el gráfico
-  del contrato nuevo los niveles aparecerían desplazados por la base
-  (diferencia de precio entre los dos contratos).
+  sobre el contrato viejo, pero la mayoría opera ya el nuevo. Desde el
+  17-dic-2026 (contrato_tras_roll) la escalera sale DESDE EL ROLL en precios
+  del contrato nuevo: a cada opción del viejo se le suma la base (diferencia
+  de liquidación entre los dos), igual que el oro o el SPX en el ES. Así los
+  niveles, la frontera y el régimen valen en el gráfico que se opera.
 """
 from datetime import timedelta
 
@@ -54,6 +56,17 @@ def siguiente(codigo):
     return f"{inverso[mes]}{anio % 100:02d}"
 
 
+def contrato_tras_roll(codigo, fecha_sesion, futuros):
+    """Contrato en cuyos precios sale la escalera: desde el roll (jueves, 8 días antes del
+    vencimiento) el siguiente trimestral, si su liquidación está en `futuros`; si no, `codigo`."""
+    if not codigo or codigo[:3] not in MESES or not futuros:
+        return codigo
+    sig = siguiente(codigo)
+    if sig in futuros and fecha_sesion >= fecha_roll(codigo):
+        return sig
+    return codigo
+
+
 def _corta(d):
     return f"{NOMBRE_DIA[d.weekday()]} {d.day} {NOMBRE_MES[d.month - 1]}"
 
@@ -73,15 +86,15 @@ def info(fecha_sesion, codigo, futuros, dias_aviso=5, raiz="NQ"):
 
     aviso = None
     if roll <= fecha_sesion <= venc:
-        aviso = (f"Ya pasó el cambio de contrato (roll, {_corta(roll)}): el volumen está en {siguiente_tv}, "
-                 f"pero estos niveles siguen en precios de {actual_tv} (las opciones de esta semana son sobre "
-                 f"ese contrato) hasta su vencimiento el {_corta(venc)}. En el gráfico de {siguiente_tv} "
-                 f"aparecerían desplazados por la base ({txt_base}): usa el gráfico de {actual_tv}.")
+        # Solo si la escalera no pudo pasarse al contrato siguiente (falta su liquidación)
+        aviso = (f"Ya pasó el cambio de contrato (roll, {_corta(roll)}), pero falta la liquidación de "
+                 f"{siguiente_tv}: estos niveles siguen en precios de {actual_tv}. En el gráfico de "
+                 f"{siguiente_tv} aparecerían desplazados por la base ({txt_base}).")
     elif fecha_sesion < roll and habiles_entre(fecha_sesion, roll) <= dias_aviso:
         aviso = (f"Se acerca el cambio de contrato (roll): {_corta(roll)}, dentro de "
-                 f"{habiles_entre(fecha_sesion, roll)} días hábiles. Desde ese día el volumen pasa a "
-                 f"{siguiente_tv}, pero los niveles seguirán en precios de {actual_tv} hasta el "
-                 f"{_corta(venc)}. Base actual {siguiente_tv} − {actual_tv}: {txt_base}.")
+                 f"{habiles_entre(fecha_sesion, roll)} días hábiles. Desde ese día la escalera sale en "
+                 f"precios de {siguiente_tv} (pásate a ese gráfico). Base actual {siguiente_tv} − "
+                 f"{actual_tv}: {txt_base}.")
     return {
         "codigo": codigo, "tradingview": actual_tv, "siguiente": siguiente_tv,
         "roll": roll, "vencimiento": venc, "base": base, "aviso": aviso,

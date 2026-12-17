@@ -12,6 +12,7 @@ import sys
 import numpy as np
 
 from calculos import config as configuracion
+from calculos import contrato as ctr
 from calculos import extendidos, gex, jerarquia, movimiento, niveles, vista_corta
 from calculos.calendario import habiles_entre, siguiente_habil
 from calculos.griegas import anadir_gamma, anadir_iv
@@ -93,6 +94,11 @@ def calcular(df, info, config, precio_manual=None):
     else:
         futuro_front = float(df.loc[df["vencimiento"].idxmin(), "futuro"])
         contrato_ref = next((k for k, v in info.get("futuros", {}).items() if v == futuro_front), None)
+        # Desde el roll, en precios del contrato siguiente (el que se opera): las opciones del
+        # contrato viejo se trasladan con la base (strike_ref, más abajo)
+        siguiente = ctr.contrato_tras_roll(contrato_ref, fecha_sesion, info.get("futuros", {}))
+        if siguiente != contrato_ref:
+            futuro_front, contrato_ref = float(info["futuros"][siguiente]), siguiente
     precio_ref = float(precio_manual) if precio_manual else futuro_front
     origen_precio = "escrito a mano" if precio_manual else "liquidación del futuro (cierre anterior)"
     # Strikes expresados en precio del futuro de referencia (por si hay
@@ -115,9 +121,11 @@ def calcular(df, info, config, precio_manual=None):
     if not hay_0dte:
         avisos.append(f"No hay opciones que venzan el {fecha_sesion}: se usa el vencimiento {venc_cercano}.")
     d0 = df[df["vencimiento"] == venc_cercano]
-    iv = movimiento.iv_atm(d0, precio_ref)
+    # IV y straddle en el dinero de SU futuro (tras el roll, la 0DTE va sobre el contrato viejo)
+    f0 = float(d0["futuro"].iloc[0])
+    iv = movimiento.iv_atm(d0, f0)
     mov = movimiento.movimiento_esperado(precio_ref, iv)
-    straddle, k_straddle = movimiento.straddle_atm(d0, futuro_front)
+    straddle, k_straddle = movimiento.straddle_atm(d0, f0 * futuro_front / precio_ref)
 
     # 5. Perfil de GEX y gamma flip
     perfil = gex.perfil_gex(df, precio_ref, config)

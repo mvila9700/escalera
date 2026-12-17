@@ -1086,9 +1086,14 @@ if barstate.islast
         fila += 1
         string ra = na(gexApertura) ? "—" : gexApertura >= 0 ? "positiva" : "negativa"
         string rv = na(gexAhora) ? "—" : gexAhora >= 0 ? "positiva" : "negativa"
-        table.cell(cuadro, 1, fila, "Régimen en vivo: gamma " + rv + " (apertura " + ra + ")",
-             text_color = rv == "positiva" ? #0ca30c : rv == "negativa" ? C_MAL : C_TEXTO,
-             text_size = size.small, text_halign = text.align_left)
+        // Si el gráfico es de otro contrato (otro mes), el precio no es comparable con los niveles:
+        // el régimen en vivo saldría mal (17-dic-2026: NQH2027 con niveles de NQZ2026)
+        string grafV = na(syminfo.current_contract) ? syminfo.ticker : syminfo.current_contract
+        bool otroMes = contrato != "" and mesContrato(grafV) != mesContrato(contrato)
+        table.cell(cuadro, 1, fila, otroMes ? "Régimen en vivo: NO VALE (niveles de " + contrato + ", gráfico " + grafV + ")" :
+             "GAMMA " + str.upper(rv) + " (en vivo; apertura " + ra + ")",
+             text_color = otroMes ? C_AVISO : rv == "positiva" ? #0ca30c : rv == "negativa" ? C_MAL : C_TEXTO,
+             text_size = size.normal, text_halign = text.align_left)
         fila += 1
         if mostrarNV
             string mcv = ""

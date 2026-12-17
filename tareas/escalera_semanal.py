@@ -33,6 +33,7 @@ from zoneinfo import ZoneInfo
 import numpy as np
 
 from calculos import config as configuracion
+from calculos import contrato as ctr
 from calculos import gex, movimiento
 from calculos.calendario import anterior_habil, es_habil, habiles_entre, siguiente_habil
 from calculos.config import RAIZ
@@ -125,6 +126,8 @@ def preparar(df, boletin, primera, liq_viernes, jueves, config):
     # contrato es cada precio (DEC26: precio) y liq_viernes trae el cierre del viernes de cada uno.
     front_jueves = float(df.loc[df["vencimiento"].idxmin(), "futuro"])
     contrato = next((k for k, v in jueves.items() if v == front_jueves), None)
+    # Desde el roll, en precios del contrato siguiente (el que se opera)
+    contrato = ctr.contrato_tras_roll(contrato, primera, liq_viernes)
     if contrato not in liq_viernes:
         raise ErrorDatos(f"Falta la liquidación del viernes del futuro {contrato}.")
     ref = float(liq_viernes[contrato])
@@ -198,7 +201,8 @@ def calcular_semana(df, info, liq_viernes, lunes, config, boletin=None):
     dias = habiles_entre(primera, ultima) + 1
     t_semana = dias / 252
     venc_iv = max(semana["vencimiento"])
-    iv = movimiento.iv_atm(semana[semana["vencimiento"] == venc_iv], ref)
+    d_iv = semana[semana["vencimiento"] == venc_iv]
+    iv = movimiento.iv_atm(d_iv, float(d_iv["futuro"].iloc[0]))   # en el dinero de SU futuro
     sigma = ref * iv * np.sqrt(t_semana)
     lo95, hi95 = ref - 2 * sigma, ref + 2 * sigma
     return {
