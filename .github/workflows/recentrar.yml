@@ -29,6 +29,23 @@ jobs:
           path: datos/oi/*.dbn.zst
           key: oi-none
           restore-keys: oi-
+      - name: Datos de Databento si la caché no los tiene (céntimos, con los topes de siempre)
+        env:
+          DATABENTO_API_KEY: ${{ secrets.DATABENTO_API_KEY }}
+          TZ: Europe/Madrid
+        run: |
+          python - <<'PY'
+          from datetime import date
+          from tareas import escalera_databento as ed
+          from tareas.databento_velas import _cliente
+          indice = "${{ github.event.inputs.indice }}"
+          hoy = date.today()
+          cliente, error = _cliente()
+          if not cliente:
+              raise SystemExit(f"Databento no disponible: {error}")
+          coste, error = ed.descargar(cliente, indice, ed.boletin_de(hoy), ed._config(), hoy, esperar=False)
+          print(f"{indice}: {coste:.4f} $", error or "")
+          PY
       - name: Recentrar
         env:
           TZ: Europe/Madrid
@@ -38,5 +55,5 @@ jobs:
       - name: Guardar
         run: |
           git config user.name "escalera-bot"; git config user.email "escalera-bot@users.noreply.github.com"
-          git add -A datos/historico HOY_*.txt docs
-          git diff --cached --quiet || (git commit -m "Recentrada ${{ github.event.inputs.indice }} en ${{ github.event.inputs.precio }}" && git push)
+          git add -A datos/historico datos/oi/gasto_databento.json HOY_*.txt docs
+          git diff --cached --quiet || (git commit -m "Recentrada ${{ github.event.inputs.indice }} en ${{ github.event.inputs.precio }}" && git pull --rebase -q && git push)
