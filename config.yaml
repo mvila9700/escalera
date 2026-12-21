@@ -252,6 +252,10 @@ niveles:
   # relevante dentro del rango del 68 % y los números redondos (múltiplos de
   # este valor) con OI relevante dentro del rango del 95 %. 0 = desactivado.
   numero_redondo_cada: 500
+  # Dónde entra el "OI relevante" de cualquier strike: 68 (solo dentro del rango
+  # del 68 %) o 95 (en todo el rango del 95 %). 95 desde el 21-dic-2026: con 68,
+  # al acercarse el precio a un borde del rango, ese lado se quedaba sin niveles.
+  oi_relevante_rango: 95
   # Muro de calls / Muro de puts = strike con más calls / puts abiertas
   # (por open interest, no por GEX).
   iman_distancia_puntos: 150   # el imán se busca a esta distancia del precio

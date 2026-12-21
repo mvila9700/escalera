@@ -10,9 +10,9 @@ Tipos (todos los umbrales en config.yaml, apartado "niveles"):
 - Muro de calls: strike con más CALLS abiertas (open interest, no GEX).
 - Muro de puts:  strike con más PUTS abiertas (open interest, no GEX).
 - OI relevante:  strikes que entran siempre en la escalera aunque no tengan
-                 otro tipo: los del 25 % con más OI dentro del rango del 68 %
-                 y los números redondos (cada 500) con OI relevante dentro
-                 del rango del 95 %.
+                 otro tipo: los del 25 % con más OI dentro del rango
+                 `oi_relevante_rango` (68 o 95; desde el 21-dic-2026, 95) y los
+                 números redondos (cada 500) con OI relevante dentro del 95 %.
 
 La GEX se usa para el régimen, la frontera, las resistencias y las zonas de
 aceleración; los muros y el "OI relevante" van por open interest.
@@ -95,10 +95,15 @@ def clasificar(tabla, precio_ref, perfil, config, rango_68=None):
     if (tabla["oi_puts"] > 0).any():
         marcar(tabla.loc[tabla["oi_puts"].idxmax(), "strike"], "Muro de puts")
 
-    # Strikes que entran siempre: OI relevante en el 68 % y redondos en el 95 %
+    # Strikes que entran siempre: OI relevante en el 68 % (o en todo el 95 % si
+    # oi_relevante_rango = 95; la tabla ya llega al 95 %) y redondos en el 95 %.
+    # Con el 68 %, tras una subida o bajada el lado al que va el precio se quedaba
+    # casi sin niveles (21-dic-2026: 28.750, con 1.263 contratos, no salía).
     con_tipo = {s for s, t in marcas.items() if t & set(ORDEN_TIPOS)}
     incluir = set()
-    if rango_68 is not None:
+    if c.get("oi_relevante_rango", 68) >= 95:
+        incluir |= set(relevante["strike"].astype(float))
+    elif rango_68 is not None:
         en_68 = relevante[relevante["strike"].between(*rango_68)]
         incluir |= set(en_68["strike"].astype(float))
     cada = c.get("numero_redondo_cada", 0)
