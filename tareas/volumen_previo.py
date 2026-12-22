@@ -10,7 +10,7 @@ Velas: las de 1 minuto por sesión de Databento que ya usa «Estado hoy» (tarea
 contrato de la escalera, ventana Globex, guardadas en datos/velas/databento/ para no pagarlas dos veces,
 con los topes de databento_diario). Además, si Databento ya tiene algo de la noche de la sesión que se
 genera, esas velas (sin guardar, céntimos) cuentan para la mitigación. Si algo falla, la escalera sale
-igual, sin «VP=».
+igual, sin «VP=». Los de la sesión anterior salen siempre, aunque ya se hayan tocado («VP=...:A»).
 """
 import argparse
 import copy
@@ -111,7 +111,8 @@ def calcular(sesion, velas, config):
         despues = todas[todas.index >= _hora_ny(d, 16, 0)]
         sesiones.append({"fecha": d, "rth": rth, "despues": despues})
     hasta = todas.index.max().isoformat() if todas is not None and len(todas) else None
-    return vp.niveles(sesiones, float(cfg.get("tramo_puntos", 5)), float(cfg.get("value_area", 0.70))), hasta
+    return vp.niveles(sesiones, float(cfg.get("tramo_puntos", 5)), float(cfg.get("value_area", 0.70)),
+                      ayer=sesiones_previas(sesion, 1)[0]), hasta
 
 
 def anadir(datos, config=None, cliente=None, hoy=None):
@@ -131,7 +132,7 @@ def anadir(datos, config=None, cliente=None, hoy=None):
             "nota": "Solo referencia visual: sin ventaja estable en el estudio del 15-nov-2026; no son niveles de la escalera.",
             "sesiones": [str(d) for d in sorted(velas) if d < sesion], "faltan": motivos,
             "mitigacion_hasta": hasta, "tramo_puntos": cfg.get("tramo_puntos"), "niveles": lista}
-        logging.info("Volumen previo %s %s: %d sin mitigar (%s)%s", indice, sesion, len(lista),
+        logging.info("Volumen previo %s %s: %d de ayer o sin mitigar (%s)%s", indice, sesion, len(lista),
                      ", ".join(f"{n['tipo']} {n['precio']:g} {n['dia']}" for n in lista) or "ninguno",
                      f"; faltan {motivos}" if motivos else "")
         return datos["volumen_previo"]

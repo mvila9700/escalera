@@ -14,6 +14,8 @@ Método (el clásico de la value area; no había otro en el proyecto):
   VAH = tramo más alto de la value area · VAL = tramo más bajo.
 - Mitigado: alguna vela posterior al cierre de esa sesión (16:00 de Nueva York; incluida la noche)
   tiene el precio entre su mínimo y su máximo.
+- Los de la sesión anterior se quedan siempre, tocados o no (22-dic-2026, pedido por Marc); los de dos
+  sesiones o más desaparecen en cuanto se tocan.
 """
 import numpy as np
 import pandas as pd
@@ -68,9 +70,10 @@ def tocado(precio, velas):
     return bool(((velas["low"] <= precio) & (velas["high"] >= precio)).any())
 
 
-def niveles(sesiones, tramo, parte=0.70):
+def niveles(sesiones, tramo, parte=0.70, ayer=None):
     """sesiones: lista de {"fecha": date, "rth": velas 9:30-16:00, "despues": velas desde el cierre}.
-    Devuelve los no mitigados: [{"tipo": "VAL"|"POC"|"VAH", "precio", "dia": "AAAA-MM-DD"}], por día y tipo."""
+    `ayer`: fecha de la sesión anterior; los suyos salen siempre, con "ayer": True.
+    Devuelve esos y los no mitigados: [{"tipo": "VAL"|"POC"|"VAH", "precio", "dia": "AAAA-MM-DD"}], por día y tipo."""
     res = []
     for s in sesiones:
         va = value_area(perfil(s["rth"], tramo), parte)
@@ -78,6 +81,9 @@ def niveles(sesiones, tramo, parte=0.70):
             continue
         poc, val, vah = va
         for tipo, precio in zip(TIPOS, (val, poc, vah)):
-            if not tocado(precio, s.get("despues")):
-                res.append({"tipo": tipo, "precio": precio, "dia": str(s["fecha"])})
+            nivel = {"tipo": tipo, "precio": precio, "dia": str(s["fecha"])}
+            if ayer is not None and s["fecha"] == ayer:
+                res.append({**nivel, "ayer": True})
+            elif not tocado(precio, s.get("despues")):
+                res.append(nivel)
     return res

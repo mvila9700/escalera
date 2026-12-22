@@ -63,6 +63,7 @@ Confluencia con QQQ/NDX (opcional; calculos/confluencia.py):
 Volumen de los días anteriores (opcional; SOLO referencia visual, no son niveles de la escalera):
     VP=tipo:precio:AAAAMMDD   VAL, VAH o POC de una de las 5 sesiones anteriores que el precio aún no
                               ha vuelto a tocar (tareas/volumen_previo.py), p. ej. VP=VAL:27650:20261109.
+                              Los de la sesión anterior van siempre, tocados o no, con «:A» al final.
                               Los indicadores antiguos lo ignoran.
 Gamma en vivo (opcional, al final): gv=… con calls, puts y σ√T por strike y grupo de
 vencimientos para que el indicador recalcule frontera, régimen y fuerza de los niveles con el
@@ -234,7 +235,8 @@ def texto_esc2(d, sym=None, decimales=None):
     for e in (d.get("confluencia") or {}).get("solo") or []:
         partes.append(f"LQ={f(e['desde'])}-{f(e['hasta'])}:{e['fuente'][0]}")   # solo QQQ (Q) o NDX (N)
     for n in (d.get("volumen_previo") or {}).get("niveles") or []:
-        partes.append(f"VP={n['tipo']}:{f(n['precio'])}:{str(n['dia']).replace('-', '')}")   # solo referencia
+        partes.append(f"VP={n['tipo']}:{f(n['precio'])}:{str(n['dia']).replace('-', '')}"
+                      + (":A" if n.get("ayer") else ""))   # solo referencia; A = sesión anterior (no se borra)
     for k, t in claves(d):
         partes.append(f"KL={f(k)}:{t}")      # nivel CLAVE: O = más OI del día, N = más OI nuevo (ΔOI)
     if d.get("gamma_vivo"):
